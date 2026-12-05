@@ -1,0 +1,5 @@
+License to be chosen by the authors (placeholder).
+
+The code in this repository does not include any dataset. Each dataset keeps its own license:
+ViFailback (see its Hugging Face page), AgiBot World 2026 (CC BY-NC-SA 4.0), BotFails (Apache-2.0),
+RoboVAD (CC BY-NC-ND 4.0: non-commercial use, no redistribution of the data or of anything derived from it).

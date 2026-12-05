@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memjudge"
+version = "1.0.0"
+description = "Memory-grounded robot failure detection: Contrastive Memory Retrieval (CMR) and a memory-grounded VLM judge"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+video = ["torch", "transformers", "av"]
+
+[tool.setuptools.packages.find]
+include = ["memjudge*"]
+
+[tool.setuptools.package-data]
+memjudge = ["data/BANK.md", "vlm/prompt.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,12 @@
+# data, features, caches and outputs at the repository root (see README, "Data")
+/datasets/
+/features/
+/outputs/
+/figures/
+/bench/
+/.cache/
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/

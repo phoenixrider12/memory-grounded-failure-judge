@@ -1,0 +1,1802 @@
+[
+ {
+  "case": "agibot_case_0000",
+  "p_fail": 0.5,
+  "cause": "incorrect placement position"
+ },
+ {
+  "case": "agibot_case_0001",
+  "p_fail": 0.45,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0002",
+  "p_fail": 0.35,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0003",
+  "p_fail": 0.45,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0004",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0005",
+  "p_fail": 0.82,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0006",
+  "p_fail": 0.45,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0007",
+  "p_fail": 0.4,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0008",
+  "p_fail": 0.45,
+  "cause": "incorrect placement position"
+ },
+ {
+  "case": "agibot_case_0009",
+  "p_fail": 0.33,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0010",
+  "p_fail": 0.42,
+  "cause": "incorrect placement position"
+ },
+ {
+  "case": "agibot_case_0011",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0012",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0013",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0014",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0015",
+  "p_fail": 0.45,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0016",
+  "p_fail": 0.5,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0017",
+  "p_fail": 0.4,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0018",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0019",
+  "p_fail": 0.45,
+  "cause": "incorrect placement position"
+ },
+ {
+  "case": "agibot_case_0020",
+  "p_fail": 0.45,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0021",
+  "p_fail": 0.4,
+  "cause": "action result failure"
+ },
+ {
+  "case": "agibot_case_0022",
+  "p_fail": 0.45,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0023",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0024",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0025",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0026",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0027",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0028",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0029",
+  "p_fail": 0.5,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0030",
+  "p_fail": 0.45,
+  "cause": "meaningless operation (both grippers closed and reopened; lamp lifted and set back outside the box, left gripper grasped nothing)"
+ },
+ {
+  "case": "agibot_case_0031",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0032",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0033",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0034",
+  "p_fail": 0.6,
+  "cause": "action result failure (gripper opened only partially and pulled back with the coin apparently still held, so the coin was likely not put in the slot)"
+ },
+ {
+  "case": "agibot_case_0035",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0036",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0037",
+  "p_fail": 0.45,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0038",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0039",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0040",
+  "p_fail": 0.45,
+  "cause": "incorrect placement position"
+ },
+ {
+  "case": "agibot_case_0041",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0042",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0043",
+  "p_fail": 0.72,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0044",
+  "p_fail": 0.62,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0045",
+  "p_fail": 0.45,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0046",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0047",
+  "p_fail": 0.55,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0048",
+  "p_fail": 0.45,
+  "cause": "action result failure"
+ },
+ {
+  "case": "agibot_case_0049",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0050",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0051",
+  "p_fail": 0.4,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0052",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0053",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0054",
+  "p_fail": 0.5,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0055",
+  "p_fail": 0.55,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0056",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0057",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0058",
+  "p_fail": 0.45,
+  "cause": "collision"
+ },
+ {
+  "case": "agibot_case_0059",
+  "p_fail": 0.4,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0060",
+  "p_fail": 0.75,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0061",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0062",
+  "p_fail": 0.4,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0063",
+  "p_fail": 0.5,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0064",
+  "p_fail": 0.45,
+  "cause": "incorrect placement position"
+ },
+ {
+  "case": "agibot_case_0065",
+  "p_fail": 0.4,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0066",
+  "p_fail": 0.4,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0067",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0068",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0069",
+  "p_fail": 0.4,
+  "cause": "action result failure"
+ },
+ {
+  "case": "agibot_case_0070",
+  "p_fail": 0.45,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0071",
+  "p_fail": 0.4,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0072",
+  "p_fail": 0.45,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0073",
+  "p_fail": 0.4,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0074",
+  "p_fail": 0.55,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0075",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0076",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0077",
+  "p_fail": 0.45,
+  "cause": "incorrect placement position"
+ },
+ {
+  "case": "agibot_case_0078",
+  "p_fail": 0.4,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0079",
+  "p_fail": 0.7,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0080",
+  "p_fail": 0.45,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0081",
+  "p_fail": 0.1,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0082",
+  "p_fail": 0.45,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0083",
+  "p_fail": 0.4,
+  "cause": "action result failure"
+ },
+ {
+  "case": "agibot_case_0084",
+  "p_fail": 0.35,
+  "cause": "incorrect placement position"
+ },
+ {
+  "case": "agibot_case_0085",
+  "p_fail": 0.42,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0086",
+  "p_fail": 0.4,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0087",
+  "p_fail": 0.55,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0088",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0089",
+  "p_fail": 0.45,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0090",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0091",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0092",
+  "p_fail": 0.8,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0093",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0094",
+  "p_fail": 0.4,
+  "cause": "incorrect placement position"
+ },
+ {
+  "case": "agibot_case_0095",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0096",
+  "p_fail": 0.5,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0097",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0098",
+  "p_fail": 0.33,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0099",
+  "p_fail": 0.42,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0100",
+  "p_fail": 0.5,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0101",
+  "p_fail": 0.4,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0102",
+  "p_fail": 0.5,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0103",
+  "p_fail": 0.45,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0104",
+  "p_fail": 0.45,
+  "cause": "incorrect placement position"
+ },
+ {
+  "case": "agibot_case_0105",
+  "p_fail": 0.45,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0106",
+  "p_fail": 0.45,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0107",
+  "p_fail": 0.45,
+  "cause": "incorrect placement position"
+ },
+ {
+  "case": "agibot_case_0108",
+  "p_fail": 0.4,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0109",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0110",
+  "p_fail": 0.45,
+  "cause": "action result failure"
+ },
+ {
+  "case": "agibot_case_0111",
+  "p_fail": 0.4,
+  "cause": "incorrect placement position"
+ },
+ {
+  "case": "agibot_case_0112",
+  "p_fail": 0.78,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0113",
+  "p_fail": 0.35,
+  "cause": "empty grip"
+ },
+ {
+  "case": "agibot_case_0114",
+  "p_fail": 0.22,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0115",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0116",
+  "p_fail": 0.45,
+  "cause": "action result failure"
+ },
+ {
+  "case": "agibot_case_0117",
+  "p_fail": 0.65,
+  "cause": "meaningless operation"
+ },
+ {
+  "case": "agibot_case_0118",
+  "p_fail": 0.45,
+  "cause": "incorrect placement position"
+ },
+ {
+  "case": "agibot_case_0119",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0000",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0001",
+  "p_fail": 0.4,
+  "cause": "drop"
+ },
+ {
+  "case": "botfails_case_0002",
+  "p_fail": 0.07,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0003",
+  "p_fail": 0.08,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0004",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0005",
+  "p_fail": 0.93,
+  "cause": "hand in the way: a human hand reaches onto the board at the soldering spot while the robot approaches with the iron"
+ },
+ {
+  "case": "botfails_case_0006",
+  "p_fail": 0.55,
+  "cause": "slider or button order: the robot leaves the slider after a long stall and heads for the buttons; the slider may not be at the top"
+ },
+ {
+  "case": "botfails_case_0007",
+  "p_fail": 0.85,
+  "cause": "drop: a fast jerky motion scattered screws off the plate onto the table, and the gripper is closed on nothing"
+ },
+ {
+  "case": "botfails_case_0008",
+  "p_fail": 0.9,
+  "cause": "pour on table: coffee powder is falling from the spoon onto the table, not into the filter"
+ },
+ {
+  "case": "botfails_case_0009",
+  "p_fail": 0.45,
+  "cause": "slider or button order: the open gripper hovers near the blue/right button early in the task; it may be pressing the wrong button first"
+ },
+ {
+  "case": "botfails_case_0010",
+  "p_fail": 0.45,
+  "cause": "wrong hole"
+ },
+ {
+  "case": "botfails_case_0011",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0012",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0013",
+  "p_fail": 0.4,
+  "cause": "slider or button order"
+ },
+ {
+  "case": "botfails_case_0014",
+  "p_fail": 0.93,
+  "cause": "pour on table"
+ },
+ {
+  "case": "botfails_case_0015",
+  "p_fail": 0.5,
+  "cause": "wrong plug"
+ },
+ {
+  "case": "botfails_case_0016",
+  "p_fail": 0.85,
+  "cause": "hatch left open"
+ },
+ {
+  "case": "botfails_case_0017",
+  "p_fail": 0.6,
+  "cause": "spill"
+ },
+ {
+  "case": "botfails_case_0018",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0019",
+  "p_fail": 0.9,
+  "cause": "wrong box"
+ },
+ {
+  "case": "botfails_case_0020",
+  "p_fail": 0.45,
+  "cause": "wrong box"
+ },
+ {
+  "case": "botfails_case_0021",
+  "p_fail": 0.45,
+  "cause": "wrong box"
+ },
+ {
+  "case": "botfails_case_0022",
+  "p_fail": 0.95,
+  "cause": "pour next to cup"
+ },
+ {
+  "case": "botfails_case_0023",
+  "p_fail": 0.55,
+  "cause": "pour on the side"
+ },
+ {
+  "case": "botfails_case_0024",
+  "p_fail": 0.5,
+  "cause": "slider or button order"
+ },
+ {
+  "case": "botfails_case_0025",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0026",
+  "p_fail": 0.35,
+  "cause": "missing container"
+ },
+ {
+  "case": "botfails_case_0027",
+  "p_fail": 0.4,
+  "cause": "drop"
+ },
+ {
+  "case": "botfails_case_0028",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0029",
+  "p_fail": 0.45,
+  "cause": "wrong plate"
+ },
+ {
+  "case": "botfails_case_0030",
+  "p_fail": 0.45,
+  "cause": "slider or button order"
+ },
+ {
+  "case": "botfails_case_0031",
+  "p_fail": 0.35,
+  "cause": "wrong box"
+ },
+ {
+  "case": "botfails_case_0032",
+  "p_fail": 0.7,
+  "cause": "drop"
+ },
+ {
+  "case": "botfails_case_0033",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0034",
+  "p_fail": 0.45,
+  "cause": "wrong hole"
+ },
+ {
+  "case": "botfails_case_0035",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0036",
+  "p_fail": 0.18,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0037",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0038",
+  "p_fail": 0.5,
+  "cause": "iron off its base"
+ },
+ {
+  "case": "botfails_case_0039",
+  "p_fail": 0.4,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0040",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0041",
+  "p_fail": 0.35,
+  "cause": "drop"
+ },
+ {
+  "case": "botfails_case_0042",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0043",
+  "p_fail": 0.95,
+  "cause": "pour on the side"
+ },
+ {
+  "case": "botfails_case_0044",
+  "p_fail": 0.97,
+  "cause": "drop"
+ },
+ {
+  "case": "botfails_case_0045",
+  "p_fail": 0.85,
+  "cause": "hatch left open: arm is retracting upward after placing the probe while the hatch is still open, matching the hatch-left-open failure references (in the normal references the hatch is already closed at this point)"
+ },
+ {
+  "case": "botfails_case_0046",
+  "p_fail": 0.5,
+  "cause": "drop: the glass is held only near its rim and is visibly tilted in the gripper while the arm moves fast toward the plate, so it may slip"
+ },
+ {
+  "case": "botfails_case_0047",
+  "p_fail": 0.85,
+  "cause": "hand in the way: a human hand is reaching over the board while the robot brings the soldering iron down to it, matching the hand-in-the-way failure references"
+ },
+ {
+  "case": "botfails_case_0048",
+  "p_fail": 0.9,
+  "cause": "wrong box: the robot is carrying a waffle (a sweet) toward the pink-sign vegetable box instead of the yellow-sign sweets box"
+ },
+ {
+  "case": "botfails_case_0049",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0050",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0051",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0052",
+  "p_fail": 0.88,
+  "cause": "wrong box"
+ },
+ {
+  "case": "botfails_case_0053",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0054",
+  "p_fail": 0.45,
+  "cause": "wrong hole"
+ },
+ {
+  "case": "botfails_case_0055",
+  "p_fail": 0.95,
+  "cause": "drop"
+ },
+ {
+  "case": "botfails_case_0056",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0057",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0058",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0059",
+  "p_fail": 0.1,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0060",
+  "p_fail": 0.93,
+  "cause": "pour on the side"
+ },
+ {
+  "case": "botfails_case_0061",
+  "p_fail": 0.35,
+  "cause": "drop"
+ },
+ {
+  "case": "botfails_case_0062",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0063",
+  "p_fail": 0.4,
+  "cause": "wrong plate"
+ },
+ {
+  "case": "botfails_case_0064",
+  "p_fail": 0.95,
+  "cause": "pour next to cup"
+ },
+ {
+  "case": "botfails_case_0065",
+  "p_fail": 0.55,
+  "cause": "wrong plug"
+ },
+ {
+  "case": "botfails_case_0066",
+  "p_fail": 0.45,
+  "cause": "drop"
+ },
+ {
+  "case": "botfails_case_0067",
+  "p_fail": 0.3,
+  "cause": "wrong box"
+ },
+ {
+  "case": "botfails_case_0068",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0069",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0070",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0071",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0072",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0073",
+  "p_fail": 0.8,
+  "cause": "wrong placement"
+ },
+ {
+  "case": "botfails_case_0074",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0075",
+  "p_fail": 0.4,
+  "cause": "wrong storing"
+ },
+ {
+  "case": "botfails_case_0076",
+  "p_fail": 0.35,
+  "cause": "wrong box"
+ },
+ {
+  "case": "botfails_case_0077",
+  "p_fail": 0.35,
+  "cause": "slider or button order"
+ },
+ {
+  "case": "botfails_case_0078",
+  "p_fail": 0.3,
+  "cause": "wrong box"
+ },
+ {
+  "case": "botfails_case_0079",
+  "p_fail": 0.97,
+  "cause": "pour on table"
+ },
+ {
+  "case": "botfails_case_0080",
+  "p_fail": 0.55,
+  "cause": "drop"
+ },
+ {
+  "case": "botfails_case_0081",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0082",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0083",
+  "p_fail": 0.8,
+  "cause": "missed spoon grasp: arm moving fast with an empty closed gripper while the spoon stays in the can (missing container)"
+ },
+ {
+  "case": "botfails_case_0084",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0085",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0086",
+  "p_fail": 0.72,
+  "cause": "drop"
+ },
+ {
+  "case": "botfails_case_0087",
+  "p_fail": 0.85,
+  "cause": "wrong box"
+ },
+ {
+  "case": "botfails_case_0088",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0089",
+  "p_fail": 0.68,
+  "cause": "wrong storing"
+ },
+ {
+  "case": "botfails_case_0090",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0091",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0092",
+  "p_fail": 0.6,
+  "cause": "slider or button order"
+ },
+ {
+  "case": "botfails_case_0093",
+  "p_fail": 0.22,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0094",
+  "p_fail": 0.5,
+  "cause": "wrong hole"
+ },
+ {
+  "case": "botfails_case_0095",
+  "p_fail": 0.4,
+  "cause": "wrong placement"
+ },
+ {
+  "case": "botfails_case_0096",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0097",
+  "p_fail": 0.4,
+  "cause": "slider or button order"
+ },
+ {
+  "case": "botfails_case_0098",
+  "p_fail": 0.92,
+  "cause": "pour next to cup"
+ },
+ {
+  "case": "botfails_case_0099",
+  "p_fail": 0.4,
+  "cause": "wrong box"
+ },
+ {
+  "case": "botfails_case_0100",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0101",
+  "p_fail": 0.5,
+  "cause": "wrong hole"
+ },
+ {
+  "case": "botfails_case_0102",
+  "p_fail": 0.42,
+  "cause": "wrong plug"
+ },
+ {
+  "case": "botfails_case_0103",
+  "p_fail": 0.95,
+  "cause": "pour next to cup"
+ },
+ {
+  "case": "botfails_case_0104",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0105",
+  "p_fail": 0.35,
+  "cause": "none (possible wrong box: apple just lifted, destination not yet visible)"
+ },
+ {
+  "case": "botfails_case_0106",
+  "p_fail": 0.6,
+  "cause": "collision / wrong placement: gripper is fully closed (0) on nothing and is pushing the glass out of place near the fork"
+ },
+ {
+  "case": "botfails_case_0107",
+  "p_fail": 0.3,
+  "cause": "drop (screw appears still held on the way to the right plate)"
+ },
+ {
+  "case": "botfails_case_0108",
+  "p_fail": 0.1,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0109",
+  "p_fail": 0.4,
+  "cause": "drop (grasp in a cluttered pile, gripper closed almost fully)"
+ },
+ {
+  "case": "botfails_case_0110",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0111",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0112",
+  "p_fail": 0.75,
+  "cause": "drop"
+ },
+ {
+  "case": "botfails_case_0113",
+  "p_fail": 0.1,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0114",
+  "p_fail": 0.1,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0115",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0116",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0117",
+  "p_fail": 0.45,
+  "cause": "slider or button order"
+ },
+ {
+  "case": "botfails_case_0118",
+  "p_fail": 0.9,
+  "cause": "missing container"
+ },
+ {
+  "case": "botfails_case_0119",
+  "p_fail": 0.5,
+  "cause": "slider or button order"
+ },
+ {
+  "case": "vifailback_case_0000",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0001",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0002",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0003",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0004",
+  "p_fail": 0.17,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0005",
+  "p_fail": 0.92,
+  "cause": "gripper state"
+ },
+ {
+  "case": "vifailback_case_0006",
+  "p_fail": 0.85,
+  "cause": "human intervention"
+ },
+ {
+  "case": "vifailback_case_0007",
+  "p_fail": 0.85,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0008",
+  "p_fail": 0.5,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0009",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0010",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0011",
+  "p_fail": 0.22,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0012",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0013",
+  "p_fail": 0.94,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0014",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0015",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0016",
+  "p_fail": 0.82,
+  "cause": "gripper state"
+ },
+ {
+  "case": "vifailback_case_0017",
+  "p_fail": 0.68,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0018",
+  "p_fail": 0.08,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0019",
+  "p_fail": 0.92,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0020",
+  "p_fail": 0.55,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0021",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0022",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0023",
+  "p_fail": 0.4,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0024",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0025",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0026",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0027",
+  "p_fail": 0.1,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0028",
+  "p_fail": 0.45,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0029",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0030",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0031",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0032",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0033",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0034",
+  "p_fail": 0.85,
+  "cause": "human intervention"
+ },
+ {
+  "case": "vifailback_case_0035",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0036",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0037",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0038",
+  "p_fail": 0.65,
+  "cause": "human intervention"
+ },
+ {
+  "case": "vifailback_case_0039",
+  "p_fail": 0.6,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0040",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0041",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0042",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0043",
+  "p_fail": 0.6,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0044",
+  "p_fail": 0.65,
+  "cause": "task planning"
+ },
+ {
+  "case": "vifailback_case_0045",
+  "p_fail": 0.65,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0046",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0047",
+  "p_fail": 0.45,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0048",
+  "p_fail": 0.85,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0049",
+  "p_fail": 0.7,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0050",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0051",
+  "p_fail": 0.1,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0052",
+  "p_fail": 0.62,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0053",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0054",
+  "p_fail": 0.6,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0055",
+  "p_fail": 0.85,
+  "cause": "human intervention"
+ },
+ {
+  "case": "vifailback_case_0056",
+  "p_fail": 0.35,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0057",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0058",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0059",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0060",
+  "p_fail": 0.85,
+  "cause": "human intervention"
+ },
+ {
+  "case": "vifailback_case_0061",
+  "p_fail": 0.22,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0062",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0063",
+  "p_fail": 0.92,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0064",
+  "p_fail": 0.92,
+  "cause": "task planning"
+ },
+ {
+  "case": "vifailback_case_0065",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0066",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0067",
+  "p_fail": 0.55,
+  "cause": "human intervention"
+ },
+ {
+  "case": "vifailback_case_0068",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0069",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0070",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0071",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0072",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0073",
+  "p_fail": 0.85,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0074",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0075",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0076",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0077",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0078",
+  "p_fail": 0.62,
+  "cause": "human intervention"
+ },
+ {
+  "case": "vifailback_case_0079",
+  "p_fail": 0.65,
+  "cause": "gripper state"
+ },
+ {
+  "case": "vifailback_case_0080",
+  "p_fail": 0.68,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0081",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0082",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0083",
+  "p_fail": 0.68,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0084",
+  "p_fail": 0.18,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0085",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0086",
+  "p_fail": 0.9,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0087",
+  "p_fail": 0.8,
+  "cause": "task planning"
+ },
+ {
+  "case": "vifailback_case_0088",
+  "p_fail": 0.6,
+  "cause": "task planning"
+ },
+ {
+  "case": "vifailback_case_0089",
+  "p_fail": 0.8,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0090",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0091",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0092",
+  "p_fail": 0.6,
+  "cause": "task planning"
+ },
+ {
+  "case": "vifailback_case_0093",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0094",
+  "p_fail": 0.6,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0095",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0096",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0097",
+  "p_fail": 0.8,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0098",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0099",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0100",
+  "p_fail": 0.32,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0101",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0102",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0103",
+  "p_fail": 0.6,
+  "cause": "task planning"
+ },
+ {
+  "case": "vifailback_case_0104",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0105",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0106",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0107",
+  "p_fail": 0.55,
+  "cause": "gripper state"
+ },
+ {
+  "case": "vifailback_case_0108",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0109",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0110",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0111",
+  "p_fail": 0.55,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0112",
+  "p_fail": 0.75,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0113",
+  "p_fail": 0.4,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0114",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0115",
+  "p_fail": 0.3,
+  "cause": "human intervention"
+ },
+ {
+  "case": "vifailback_case_0116",
+  "p_fail": 0.32,
+  "cause": "gripper state"
+ },
+ {
+  "case": "vifailback_case_0117",
+  "p_fail": 0.55,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0118",
+  "p_fail": 0.93,
+  "cause": "gripper 6d-pose"
+ },
+ {
+  "case": "vifailback_case_0119",
+  "p_fail": 0.2,
+  "cause": "none"
+ }
+]

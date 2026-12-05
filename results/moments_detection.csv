@@ -1,0 +1,211 @@
+dataset,subset,method,kind,n_pos,n_neg,detected@10%fpr,recall@p>=0.5,flags_nominal@p>=0.5
+agibot,all,CMR,score,60.0000,60.0000,0.5833,,
+agibot,now,CMR,score,40.0000,60.0000,0.8000,,
+agibot,early,CMR,score,20.0000,60.0000,0.1500,,
+agibot,all,Binary classifier,score,60.0000,60.0000,0.5167,,
+agibot,now,Binary classifier,score,40.0000,60.0000,0.6750,,
+agibot,early,Binary classifier,score,20.0000,60.0000,0.2000,,
+agibot,all,Successes only,score,60.0000,60.0000,0.1833,,
+agibot,now,Successes only,score,40.0000,60.0000,0.2000,,
+agibot,early,Successes only,score,20.0000,60.0000,0.1500,,
+agibot,all,CMR + classifier,score,60.0000,60.0000,0.5833,,
+agibot,now,CMR + classifier,score,40.0000,60.0000,0.8000,,
+agibot,early,CMR + classifier,score,20.0000,60.0000,0.1500,,
+agibot,all,Failures only,score,60.0000,60.0000,0.4333,,
+agibot,now,Failures only,score,40.0000,60.0000,0.6000,,
+agibot,early,Failures only,score,20.0000,60.0000,0.1000,,
+agibot,all,Mahalanobis,score,60.0000,60.0000,0.3167,,
+agibot,now,Mahalanobis,score,40.0000,60.0000,0.2750,,
+agibot,early,Mahalanobis,score,20.0000,60.0000,0.4000,,
+agibot,all,"RND, seed 0",score,60.0000,60.0000,0.2167,,
+agibot,now,"RND, seed 0",score,40.0000,60.0000,0.1750,,
+agibot,early,"RND, seed 0",score,20.0000,60.0000,0.3000,,
+agibot,all,"RND, seed 1",score,60.0000,60.0000,0.0833,,
+agibot,now,"RND, seed 1",score,40.0000,60.0000,0.0750,,
+agibot,early,"RND, seed 1",score,20.0000,60.0000,0.1000,,
+agibot,all,"RND, seed 2",score,60.0000,60.0000,0.2333,,
+agibot,now,"RND, seed 2",score,40.0000,60.0000,0.1500,,
+agibot,early,"RND, seed 2",score,20.0000,60.0000,0.4000,,
+agibot,all,"VLM, no memory",VLM,60.0000,60.0000,0.0732,0.2167,0.2000
+agibot,now,"VLM, no memory",VLM,40.0000,60.0000,0.0620,0.2250,0.2000
+agibot,early,"VLM, no memory",VLM,20.0000,60.0000,0.1030,0.2000,0.2000
+agibot,all,VLM + neighbors,VLM,60.0000,60.0000,0.3102,0.2667,0.0833
+agibot,now,VLM + neighbors,VLM,40.0000,60.0000,0.4290,0.3750,0.0833
+agibot,early,VLM + neighbors,VLM,20.0000,60.0000,0.0695,0.0500,0.0833
+agibot,all,VLM + neighbors + statistics,VLM,60.0000,60.0000,0.4915,0.2833,0.0000
+agibot,now,VLM + neighbors + statistics,VLM,40.0000,60.0000,0.6628,0.4000,0.0000
+agibot,early,VLM + neighbors + statistics,VLM,20.0000,60.0000,0.1500,0.0500,0.0000
+agibot,all,CMR-VLM (neighbors),CMR-VLM,60.0000,60.0000,0.5000,,
+agibot,now,CMR-VLM (neighbors),CMR-VLM,40.0000,60.0000,0.7000,,
+agibot,early,CMR-VLM (neighbors),CMR-VLM,20.0000,60.0000,0.1000,,
+agibot,all,CMR-VLM,CMR-VLM,60.0000,60.0000,0.6000,,
+agibot,now,CMR-VLM,CMR-VLM,40.0000,60.0000,0.8000,,
+agibot,early,CMR-VLM,CMR-VLM,20.0000,60.0000,0.2000,,
+botfails,all,CMR,score,60.0000,60.0000,0.5667,,
+botfails,now,CMR,score,40.0000,60.0000,0.7750,,
+botfails,early,CMR,score,20.0000,60.0000,0.1500,,
+botfails,all,Binary classifier,score,60.0000,60.0000,0.5000,,
+botfails,now,Binary classifier,score,40.0000,60.0000,0.6500,,
+botfails,early,Binary classifier,score,20.0000,60.0000,0.2000,,
+botfails,all,Successes only,score,60.0000,60.0000,0.4500,,
+botfails,now,Successes only,score,40.0000,60.0000,0.5500,,
+botfails,early,Successes only,score,20.0000,60.0000,0.2500,,
+botfails,all,CMR + classifier,score,60.0000,60.0000,0.6833,,
+botfails,now,CMR + classifier,score,40.0000,60.0000,0.8000,,
+botfails,early,CMR + classifier,score,20.0000,60.0000,0.4500,,
+botfails,all,Failures only,score,60.0000,60.0000,0.1000,,
+botfails,now,Failures only,score,40.0000,60.0000,0.1500,,
+botfails,early,Failures only,score,20.0000,60.0000,0.0000,,
+botfails,all,Mahalanobis,score,60.0000,60.0000,0.4167,,
+botfails,now,Mahalanobis,score,40.0000,60.0000,0.5250,,
+botfails,early,Mahalanobis,score,20.0000,60.0000,0.2000,,
+botfails,all,"RND, seed 0",score,60.0000,60.0000,0.2167,,
+botfails,now,"RND, seed 0",score,40.0000,60.0000,0.3000,,
+botfails,early,"RND, seed 0",score,20.0000,60.0000,0.0500,,
+botfails,all,"RND, seed 1",score,60.0000,60.0000,0.3167,,
+botfails,now,"RND, seed 1",score,40.0000,60.0000,0.4250,,
+botfails,early,"RND, seed 1",score,20.0000,60.0000,0.1000,,
+botfails,all,"RND, seed 2",score,60.0000,60.0000,0.3167,,
+botfails,now,"RND, seed 2",score,40.0000,60.0000,0.3750,,
+botfails,early,"RND, seed 2",score,20.0000,60.0000,0.2000,,
+botfails,all,"VLM, no memory",VLM,60.0000,60.0000,0.5513,0.5667,0.1167
+botfails,now,"VLM, no memory",VLM,40.0000,60.0000,0.6935,0.7000,0.1167
+botfails,early,"VLM, no memory",VLM,20.0000,60.0000,0.2670,0.3000,0.1167
+botfails,all,VLM + neighbors,VLM,60.0000,60.0000,0.7500,0.6167,0.0667
+botfails,now,VLM + neighbors,VLM,40.0000,60.0000,0.9000,0.8000,0.0667
+botfails,early,VLM + neighbors,VLM,20.0000,60.0000,0.4500,0.2500,0.0667
+botfails,all,VLM + neighbors + statistics,VLM,60.0000,60.0000,0.7775,0.5667,0.0167
+botfails,now,VLM + neighbors + statistics,VLM,40.0000,60.0000,0.9500,0.8000,0.0167
+botfails,early,VLM + neighbors + statistics,VLM,20.0000,60.0000,0.4130,0.1000,0.0167
+botfails,all,CMR-VLM (neighbors),CMR-VLM,60.0000,60.0000,0.7667,,
+botfails,now,CMR-VLM (neighbors),CMR-VLM,40.0000,60.0000,0.9750,,
+botfails,early,CMR-VLM (neighbors),CMR-VLM,20.0000,60.0000,0.3500,,
+botfails,all,CMR-VLM,CMR-VLM,60.0000,60.0000,0.7500,,
+botfails,now,CMR-VLM,CMR-VLM,40.0000,60.0000,0.9500,,
+botfails,early,CMR-VLM,CMR-VLM,20.0000,60.0000,0.3500,,
+robovad,all,CMR,score,60.0000,60.0000,0.4667,,
+robovad,now,CMR,score,40.0000,60.0000,0.6250,,
+robovad,early,CMR,score,20.0000,60.0000,0.1500,,
+robovad,all,Binary classifier,score,60.0000,60.0000,0.4000,,
+robovad,now,Binary classifier,score,40.0000,60.0000,0.5750,,
+robovad,early,Binary classifier,score,20.0000,60.0000,0.0500,,
+robovad,all,Successes only,score,60.0000,60.0000,0.3833,,
+robovad,now,Successes only,score,40.0000,60.0000,0.4250,,
+robovad,early,Successes only,score,20.0000,60.0000,0.3000,,
+robovad,all,CMR + classifier,score,60.0000,60.0000,0.4500,,
+robovad,now,CMR + classifier,score,40.0000,60.0000,0.6500,,
+robovad,early,CMR + classifier,score,20.0000,60.0000,0.0500,,
+robovad,all,Failures only,score,60.0000,60.0000,0.1833,,
+robovad,now,Failures only,score,40.0000,60.0000,0.2750,,
+robovad,early,Failures only,score,20.0000,60.0000,0.0000,,
+robovad,all,Mahalanobis,score,60.0000,60.0000,0.4167,,
+robovad,now,Mahalanobis,score,40.0000,60.0000,0.5000,,
+robovad,early,Mahalanobis,score,20.0000,60.0000,0.2500,,
+robovad,all,"RND, seed 0",score,60.0000,60.0000,0.2667,,
+robovad,now,"RND, seed 0",score,40.0000,60.0000,0.3000,,
+robovad,early,"RND, seed 0",score,20.0000,60.0000,0.2000,,
+robovad,all,"RND, seed 1",score,60.0000,60.0000,0.3500,,
+robovad,now,"RND, seed 1",score,40.0000,60.0000,0.4500,,
+robovad,early,"RND, seed 1",score,20.0000,60.0000,0.1500,,
+robovad,all,"RND, seed 2",score,60.0000,60.0000,0.1500,,
+robovad,now,"RND, seed 2",score,40.0000,60.0000,0.2250,,
+robovad,early,"RND, seed 2",score,20.0000,60.0000,0.0000,,
+robovad,all,"VLM, no memory",VLM,60.0000,60.0000,0.2703,0.4000,0.2000
+robovad,now,"VLM, no memory",VLM,40.0000,60.0000,0.3490,0.5250,0.2000
+robovad,early,"VLM, no memory",VLM,20.0000,60.0000,0.1135,0.1500,0.2000
+robovad,all,VLM + neighbors,VLM,60.0000,60.0000,0.4825,0.5167,0.1333
+robovad,now,VLM + neighbors,VLM,40.0000,60.0000,0.6575,0.6750,0.1333
+robovad,early,VLM + neighbors,VLM,20.0000,60.0000,0.1340,0.2000,0.1333
+robovad,all,VLM + neighbors + statistics,VLM,60.0000,60.0000,0.3833,0.3833,0.1167
+robovad,now,VLM + neighbors + statistics,VLM,40.0000,60.0000,0.5250,0.5250,0.1167
+robovad,early,VLM + neighbors + statistics,VLM,20.0000,60.0000,0.1000,0.1000,0.1167
+robovad,all,CMR-VLM (neighbors),CMR-VLM,60.0000,60.0000,0.4667,,
+robovad,now,CMR-VLM (neighbors),CMR-VLM,40.0000,60.0000,0.6500,,
+robovad,early,CMR-VLM (neighbors),CMR-VLM,20.0000,60.0000,0.1000,,
+robovad,all,CMR-VLM,CMR-VLM,60.0000,60.0000,0.4167,,
+robovad,now,CMR-VLM,CMR-VLM,40.0000,60.0000,0.6000,,
+robovad,early,CMR-VLM,CMR-VLM,20.0000,60.0000,0.0500,,
+vifailback,all,CMR,score,60.0000,60.0000,0.5667,,
+vifailback,now,CMR,score,40.0000,60.0000,0.7500,,
+vifailback,early,CMR,score,20.0000,60.0000,0.2000,,
+vifailback,all,Binary classifier,score,60.0000,60.0000,0.5000,,
+vifailback,now,Binary classifier,score,40.0000,60.0000,0.7000,,
+vifailback,early,Binary classifier,score,20.0000,60.0000,0.1000,,
+vifailback,all,Successes only,score,60.0000,60.0000,0.4833,,
+vifailback,now,Successes only,score,40.0000,60.0000,0.6000,,
+vifailback,early,Successes only,score,20.0000,60.0000,0.2500,,
+vifailback,all,CMR + classifier,score,60.0000,60.0000,0.5500,,
+vifailback,now,CMR + classifier,score,40.0000,60.0000,0.7500,,
+vifailback,early,CMR + classifier,score,20.0000,60.0000,0.1500,,
+vifailback,all,Failures only,score,60.0000,60.0000,0.2000,,
+vifailback,now,Failures only,score,40.0000,60.0000,0.2500,,
+vifailback,early,Failures only,score,20.0000,60.0000,0.1000,,
+vifailback,all,Mahalanobis,score,60.0000,60.0000,0.3167,,
+vifailback,now,Mahalanobis,score,40.0000,60.0000,0.4500,,
+vifailback,early,Mahalanobis,score,20.0000,60.0000,0.0500,,
+vifailback,all,"RND, seed 0",score,60.0000,60.0000,0.3500,,
+vifailback,now,"RND, seed 0",score,40.0000,60.0000,0.4250,,
+vifailback,early,"RND, seed 0",score,20.0000,60.0000,0.2000,,
+vifailback,all,"RND, seed 1",score,60.0000,60.0000,0.2833,,
+vifailback,now,"RND, seed 1",score,40.0000,60.0000,0.3750,,
+vifailback,early,"RND, seed 1",score,20.0000,60.0000,0.1000,,
+vifailback,all,"RND, seed 2",score,60.0000,60.0000,0.2000,,
+vifailback,now,"RND, seed 2",score,40.0000,60.0000,0.2500,,
+vifailback,early,"RND, seed 2",score,20.0000,60.0000,0.1000,,
+vifailback,all,"VLM, no memory",VLM,60.0000,60.0000,0.5732,0.5500,0.0667
+vifailback,now,"VLM, no memory",VLM,40.0000,60.0000,0.7365,0.7000,0.0667
+vifailback,early,"VLM, no memory",VLM,20.0000,60.0000,0.2500,0.2500,0.0667
+vifailback,all,VLM + neighbors,VLM,60.0000,60.0000,0.7833,0.6667,0.0333
+vifailback,now,VLM + neighbors,VLM,40.0000,60.0000,0.9250,0.8500,0.0333
+vifailback,early,VLM + neighbors,VLM,20.0000,60.0000,0.5000,0.3000,0.0333
+vifailback,all,VLM + neighbors + statistics,VLM,60.0000,60.0000,0.7952,0.6333,0.0167
+vifailback,now,VLM + neighbors + statistics,VLM,40.0000,60.0000,0.9208,0.8250,0.0167
+vifailback,early,VLM + neighbors + statistics,VLM,20.0000,60.0000,0.5500,0.2500,0.0167
+vifailback,all,CMR-VLM (neighbors),CMR-VLM,60.0000,60.0000,0.7167,,
+vifailback,now,CMR-VLM (neighbors),CMR-VLM,40.0000,60.0000,0.9000,,
+vifailback,early,CMR-VLM (neighbors),CMR-VLM,20.0000,60.0000,0.3500,,
+vifailback,all,CMR-VLM,CMR-VLM,60.0000,60.0000,0.6667,,
+vifailback,now,CMR-VLM,CMR-VLM,40.0000,60.0000,0.8500,,
+vifailback,early,CMR-VLM,CMR-VLM,20.0000,60.0000,0.3000,,
+mean,all,CMR,score,60.0000,60.0000,0.5458,,
+mean,now,CMR,score,40.0000,60.0000,0.7375,,
+mean,early,CMR,score,20.0000,60.0000,0.1625,,
+mean,all,Binary classifier,score,60.0000,60.0000,0.4792,,
+mean,now,Binary classifier,score,40.0000,60.0000,0.6500,,
+mean,early,Binary classifier,score,20.0000,60.0000,0.1375,,
+mean,all,Successes only,score,60.0000,60.0000,0.3750,,
+mean,now,Successes only,score,40.0000,60.0000,0.4437,,
+mean,early,Successes only,score,20.0000,60.0000,0.2375,,
+mean,all,CMR + classifier,score,60.0000,60.0000,0.5667,,
+mean,now,CMR + classifier,score,40.0000,60.0000,0.7500,,
+mean,early,CMR + classifier,score,20.0000,60.0000,0.2000,,
+mean,all,Failures only,score,60.0000,60.0000,0.2292,,
+mean,now,Failures only,score,40.0000,60.0000,0.3187,,
+mean,early,Failures only,score,20.0000,60.0000,0.0500,,
+mean,all,Mahalanobis,score,60.0000,60.0000,0.3667,,
+mean,now,Mahalanobis,score,40.0000,60.0000,0.4375,,
+mean,early,Mahalanobis,score,20.0000,60.0000,0.2250,,
+mean,all,"RND, seed 0",score,60.0000,60.0000,0.2625,,
+mean,now,"RND, seed 0",score,40.0000,60.0000,0.3000,,
+mean,early,"RND, seed 0",score,20.0000,60.0000,0.1875,,
+mean,all,"RND, seed 1",score,60.0000,60.0000,0.2583,,
+mean,now,"RND, seed 1",score,40.0000,60.0000,0.3312,,
+mean,early,"RND, seed 1",score,20.0000,60.0000,0.1125,,
+mean,all,"RND, seed 2",score,60.0000,60.0000,0.2250,,
+mean,now,"RND, seed 2",score,40.0000,60.0000,0.2500,,
+mean,early,"RND, seed 2",score,20.0000,60.0000,0.1750,,
+mean,all,"VLM, no memory",VLM,60.0000,60.0000,0.3670,0.4333,0.1458
+mean,now,"VLM, no memory",VLM,40.0000,60.0000,0.4603,0.5375,0.1458
+mean,early,"VLM, no memory",VLM,20.0000,60.0000,0.1834,0.2250,0.1458
+mean,all,VLM + neighbors,VLM,60.0000,60.0000,0.5815,0.5167,0.0792
+mean,now,VLM + neighbors,VLM,40.0000,60.0000,0.7279,0.6750,0.0792
+mean,early,VLM + neighbors,VLM,20.0000,60.0000,0.2884,0.2000,0.0792
+mean,all,VLM + neighbors + statistics,VLM,60.0000,60.0000,0.6119,0.4667,0.0375
+mean,now,VLM + neighbors + statistics,VLM,40.0000,60.0000,0.7646,0.6375,0.0375
+mean,early,VLM + neighbors + statistics,VLM,20.0000,60.0000,0.3032,0.1250,0.0375
+mean,all,CMR-VLM (neighbors),CMR-VLM,60.0000,60.0000,0.6125,,
+mean,now,CMR-VLM (neighbors),CMR-VLM,40.0000,60.0000,0.8063,,
+mean,early,CMR-VLM (neighbors),CMR-VLM,20.0000,60.0000,0.2250,,
+mean,all,CMR-VLM,CMR-VLM,60.0000,60.0000,0.6083,,
+mean,now,CMR-VLM,CMR-VLM,40.0000,60.0000,0.8000,,
+mean,early,CMR-VLM,CMR-VLM,20.0000,60.0000,0.2250,,

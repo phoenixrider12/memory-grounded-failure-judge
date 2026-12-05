@@ -1,0 +1,1802 @@
+[
+ {
+  "case": "agibot_case_0000",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0001",
+  "p_fail": 0.5,
+  "cause": "label sheet dragged/lifted along while peeling the logistics code; label not cleanly separated"
+ },
+ {
+  "case": "agibot_case_0002",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0003",
+  "p_fail": 0.4,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0004",
+  "p_fail": 0.1,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0005",
+  "p_fail": 0.5,
+  "cause": "right gripper closed almost fully, possibly a missed or unstable grasp of the lamp"
+ },
+ {
+  "case": "agibot_case_0006",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0007",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0008",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0009",
+  "p_fail": 0.45,
+  "cause": "box shifted/tilted while folding the flaps; grippers closed fully, possibly a missed flap grasp"
+ },
+ {
+  "case": "agibot_case_0010",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0011",
+  "p_fail": 0.4,
+  "cause": "robot stalled at home pose, coin not being picked/inserted"
+ },
+ {
+  "case": "agibot_case_0012",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0013",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0014",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0015",
+  "p_fail": 0.65,
+  "cause": "failed coin grasp: gripper closed then reopened away from piggy bank, coins still on table"
+ },
+ {
+  "case": "agibot_case_0016",
+  "p_fail": 0.45,
+  "cause": "coin grasp/insertion failed; arm retracted while coins remain on table"
+ },
+ {
+  "case": "agibot_case_0017",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0018",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0019",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0020",
+  "p_fail": 0.45,
+  "cause": "right gripper cycling open/closed near the coins while retreating; the coin may have been missed on the grasp attempt and the coins are still on the table"
+ },
+ {
+  "case": "agibot_case_0021",
+  "p_fail": 0.55,
+  "cause": "remote is standing upright on the table and neither gripper holds it; it may have been released or dropped during inspection"
+ },
+ {
+  "case": "agibot_case_0022",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0023",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0024",
+  "p_fail": 0.5,
+  "cause": "right gripper closed fully at the coin; the coin grasp may have missed and the gripper may be empty"
+ },
+ {
+  "case": "agibot_case_0025",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0026",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0027",
+  "p_fail": 0.45,
+  "cause": "unusual mid-air handover between the arms; the coin may not be held and the transfer may fail"
+ },
+ {
+  "case": "agibot_case_0028",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0029",
+  "p_fail": 0.5,
+  "cause": "logistics label looks crumpled or lifted at the edge while the arms press it; it may not be stuck flat on the package"
+ },
+ {
+  "case": "agibot_case_0030",
+  "p_fail": 0.45,
+  "cause": "possible missed grasp of the lamp: both grippers closed fully (to about 1) on nothing, then reopened while the lamp stays ungrasped"
+ },
+ {
+  "case": "agibot_case_0031",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0032",
+  "p_fail": 0.35,
+  "cause": "possible flap-folding problem: right gripper closed fully (to about 1) on a thin flap while the lid is being closed"
+ },
+ {
+  "case": "agibot_case_0033",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0034",
+  "p_fail": 0.5,
+  "cause": "coin may not have gone into the slot: gripper opened only partly (to 27), closed again and retracted, so the coin may have dropped or still be held"
+ },
+ {
+  "case": "agibot_case_0035",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0036",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0037",
+  "p_fail": 0.6,
+  "cause": "label handling stalled: left gripper keeps opening and closing while the arms barely move for 8 s; label may be stuck or the handover/peel failed"
+ },
+ {
+  "case": "agibot_case_0038",
+  "p_fail": 0.55,
+  "cause": "gripper re-grasping a plate it already put in the rack, suggesting the plate is not seated properly in its slot"
+ },
+ {
+  "case": "agibot_case_0039",
+  "p_fail": 0.25,
+  "cause": "none (possible risk: a box flap/tab not fully tucked)"
+ },
+ {
+  "case": "agibot_case_0040",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0041",
+  "p_fail": 0.45,
+  "cause": "label sheet / label not properly grasped or peeled by the right gripper"
+ },
+ {
+  "case": "agibot_case_0042",
+  "p_fail": 0.62,
+  "cause": "right gripper closed fully on nothing; coin left on table (missed coin grasp)"
+ },
+ {
+  "case": "agibot_case_0043",
+  "p_fail": 0.65,
+  "cause": "coin grasp missed; gripper closed and reopened, coin still on table, arm retracting"
+ },
+ {
+  "case": "agibot_case_0044",
+  "p_fail": 0.22,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0045",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0046",
+  "p_fail": 0.68,
+  "cause": "gripper closed on nothing; coin still on table, reopening to retry (missed grasp)"
+ },
+ {
+  "case": "agibot_case_0047",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0048",
+  "p_fail": 0.4,
+  "cause": "box flap/insert folding may fail; grippers fully closed with rising force"
+ },
+ {
+  "case": "agibot_case_0049",
+  "p_fail": 0.72,
+  "cause": "right gripper fully closed and lifted without the coin; coin remains on table (missed grasp)"
+ },
+ {
+  "case": "agibot_case_0050",
+  "p_fail": 0.55,
+  "cause": "left gripper pushes and rotates the remote instead of holding it steadily; the gripper ends up at the remote's edge with force spikes (unstable grasp or press)"
+ },
+ {
+  "case": "agibot_case_0051",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0052",
+  "p_fail": 0.35,
+  "cause": "possible insecure grasp of the bowl or dish: gripper closed almost fully on the thin edge while lifting"
+ },
+ {
+  "case": "agibot_case_0053",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0054",
+  "p_fail": 0.4,
+  "cause": "rising wrist force while the left gripper presses on the remote; possible button-press or remote-handling failure"
+ },
+ {
+  "case": "agibot_case_0055",
+  "p_fail": 0.6,
+  "cause": "coin grasp missed: right gripper closes on nothing, far from the coins"
+ },
+ {
+  "case": "agibot_case_0056",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0057",
+  "p_fail": 0.5,
+  "cause": "coin may not line up with the piggy bank slot; a human had to reposition the piggy bank"
+ },
+ {
+  "case": "agibot_case_0058",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0059",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0060",
+  "p_fail": 0.4,
+  "cause": "battery cover released/dropped onto table instead of being placed; left gripper oscillating open/close erratically"
+ },
+ {
+  "case": "agibot_case_0061",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0062",
+  "p_fail": 0.08,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0063",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0064",
+  "p_fail": 0.45,
+  "cause": "plate not aligned with rack slot during insertion"
+ },
+ {
+  "case": "agibot_case_0065",
+  "p_fail": 0.5,
+  "cause": "logistics label curled/stuck to gripper instead of lying flat on the package"
+ },
+ {
+  "case": "agibot_case_0066",
+  "p_fail": 0.4,
+  "cause": "manual/paper not inserted into the lamp box; still held by right gripper as arms withdraw"
+ },
+ {
+  "case": "agibot_case_0067",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0068",
+  "p_fail": 0.35,
+  "cause": "plate grasped only by thin rim edge, may slip during lift"
+ },
+ {
+  "case": "agibot_case_0069",
+  "p_fail": 0.5,
+  "cause": "white box only partially inserted into carton, flap open, grippers released"
+ },
+ {
+  "case": "agibot_case_0070",
+  "p_fail": 0.65,
+  "cause": "coin not grasped/dropped; human re-places coin on table while right gripper retracts open and empty"
+ },
+ {
+  "case": "agibot_case_0071",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0072",
+  "p_fail": 0.45,
+  "cause": "left arm pushing/displacing the package while handling label sheet; label not peeled/applied correctly"
+ },
+ {
+  "case": "agibot_case_0073",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0074",
+  "p_fail": 0.8,
+  "cause": "right gripper closed on nothing; coin left on table (missed grasp)"
+ },
+ {
+  "case": "agibot_case_0075",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0076",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0077",
+  "p_fail": 0.45,
+  "cause": "plate misaligned with dish rack slot during insertion"
+ },
+ {
+  "case": "agibot_case_0078",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0079",
+  "p_fail": 0.4,
+  "cause": "coin not inserted into slot; gripper closed empty after release near piggy bank"
+ },
+ {
+  "case": "agibot_case_0080",
+  "p_fail": 0.5,
+  "cause": "right arm retracted to rest with gripper closing on nothing while the coin is still on the table; grasp may have been missed"
+ },
+ {
+  "case": "agibot_case_0081",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0082",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0083",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0084",
+  "p_fail": 0.4,
+  "cause": "plate may have been released into the wrong rack compartment, the lower bowl section"
+ },
+ {
+  "case": "agibot_case_0085",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0086",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0087",
+  "p_fail": 0.4,
+  "cause": "coin may not have gone into the piggy bank slot; left gripper closed at the bank and it is unclear if the coin was inserted"
+ },
+ {
+  "case": "agibot_case_0088",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0089",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0090",
+  "p_fail": 0.4,
+  "cause": "right gripper approaching the small coin; possible misaligned or missed coin grasp"
+ },
+ {
+  "case": "agibot_case_0091",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0092",
+  "p_fail": 0.55,
+  "cause": "left gripper closed fully (0) with nothing visible; possible missed grasp of the coin"
+ },
+ {
+  "case": "agibot_case_0093",
+  "p_fail": 0.45,
+  "cause": "right gripper closed almost fully (2) at the bowl rim; grasp may have missed or be too shallow"
+ },
+ {
+  "case": "agibot_case_0094",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0095",
+  "p_fail": 0.35,
+  "cause": "plate grasp in progress; possible misaligned grasp of the plate rim"
+ },
+ {
+  "case": "agibot_case_0096",
+  "p_fail": 0.45,
+  "cause": "label may not be applied flat or may be stuck to the gripper"
+ },
+ {
+  "case": "agibot_case_0097",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0098",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0099",
+  "p_fail": 0.45,
+  "cause": "label sheet held loosely and flapping in the left gripper; label peel or application may fail"
+ },
+ {
+  "case": "agibot_case_0100",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0101",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0102",
+  "p_fail": 0.4,
+  "cause": "right gripper closed to near-zero, possibly grasp missed on the white sheet or lid during packing"
+ },
+ {
+  "case": "agibot_case_0103",
+  "p_fail": 0.45,
+  "cause": "right gripper closed fully on the upright box top, possibly grasping nothing (missed grasp)"
+ },
+ {
+  "case": "agibot_case_0104",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0105",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0106",
+  "p_fail": 0.5,
+  "cause": "coin released while retreating from the piggy bank, possibly not inserted into the slot (dropped)"
+ },
+ {
+  "case": "agibot_case_0107",
+  "p_fail": 0.35,
+  "cause": "plate insertion into the rack slot may miss or plate may be misplaced"
+ },
+ {
+  "case": "agibot_case_0108",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0109",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0110",
+  "p_fail": 0.22,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0111",
+  "p_fail": 0.4,
+  "cause": "plate placed in rack leaning/unstable against gripper as it closes and retreats; possible plate tipping or improper insertion"
+ },
+ {
+  "case": "agibot_case_0112",
+  "p_fail": 0.5,
+  "cause": "right gripper closed fully at table edge, likely missed grasp of the thin coin"
+ },
+ {
+  "case": "agibot_case_0113",
+  "p_fail": 0.5,
+  "cause": "right gripper closed fully and lifting with no visible coin, likely missed coin grasp"
+ },
+ {
+  "case": "agibot_case_0114",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0115",
+  "p_fail": 0.22,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0116",
+  "p_fail": 0.22,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0117",
+  "p_fail": 0.42,
+  "cause": "left gripper closed on nothing beside the manual (possible missed grasp of manual) while right places cable"
+ },
+ {
+  "case": "agibot_case_0118",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "agibot_case_0119",
+  "p_fail": 0.42,
+  "cause": "left gripper fully closed pressing on remote with rising force, remote shifting; possible failed grasp/press"
+ },
+ {
+  "case": "botfails_case_0000",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0001",
+  "p_fail": 0.35,
+  "cause": "none (possible risk: plate not seated in rack slot)"
+ },
+ {
+  "case": "botfails_case_0002",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0003",
+  "p_fail": 0.3,
+  "cause": "none (possible risk: misaligned approach to pitcher handle)"
+ },
+ {
+  "case": "botfails_case_0004",
+  "p_fail": 0.5,
+  "cause": "gripper closing nearly fully near hatch/probe, possible missed grasp"
+ },
+ {
+  "case": "botfails_case_0005",
+  "p_fail": 0.45,
+  "cause": "human intervention: hand on board during robot soldering approach"
+ },
+ {
+  "case": "botfails_case_0006",
+  "p_fail": 0.6,
+  "cause": "robot stalled/hesitating over buttons, slider not moved"
+ },
+ {
+  "case": "botfails_case_0007",
+  "p_fail": 0.9,
+  "cause": "abrupt sweeping motion scattered screws onto table"
+ },
+ {
+  "case": "botfails_case_0008",
+  "p_fail": 0.85,
+  "cause": "coffee powder spilled from spoon onto table during transport"
+ },
+ {
+  "case": "botfails_case_0009",
+  "p_fail": 0.45,
+  "cause": "hovering with wide-open gripper near buttons, possible missed button press"
+ },
+ {
+  "case": "botfails_case_0010",
+  "p_fail": 0.4,
+  "cause": "none (probe held at the measuring point; slow, small movements, no clear error)"
+ },
+ {
+  "case": "botfails_case_0011",
+  "p_fail": 0.2,
+  "cause": "none (episode just starting, arm beginning to move)"
+ },
+ {
+  "case": "botfails_case_0012",
+  "p_fail": 0.2,
+  "cause": "none (plate placed correctly, arm moving to the next object)"
+ },
+ {
+  "case": "botfails_case_0013",
+  "p_fail": 0.35,
+  "cause": "possible missed red-button press: gripper approaching at the edge of the button holder"
+ },
+ {
+  "case": "botfails_case_0014",
+  "p_fail": 0.85,
+  "cause": "coffee powder spilled on the table while carrying the spoon to the filter"
+ },
+ {
+  "case": "botfails_case_0015",
+  "p_fail": 0.4,
+  "cause": "possible bad probe insertion or release in the black plug: gripper opened after a long stall"
+ },
+ {
+  "case": "botfails_case_0016",
+  "p_fail": 0.2,
+  "cause": "none (probe seated in the plug, arm moving to close the hatch)"
+ },
+ {
+  "case": "botfails_case_0017",
+  "p_fail": 0.8,
+  "cause": "jug pushing into the cup: cup tipped and may fall or spill during the pour"
+ },
+ {
+  "case": "botfails_case_0018",
+  "p_fail": 0.45,
+  "cause": "possible misplaced fruit (yellow starfruit) in the vegetable box, or the closed gripper going back for a re-grasp"
+ },
+ {
+  "case": "botfails_case_0019",
+  "p_fail": 0.85,
+  "cause": "wrong box: green apple (fruit) being carried to the vegetable (yellow) box"
+ },
+ {
+  "case": "botfails_case_0020",
+  "p_fail": 0.35,
+  "cause": "green item released from height into the pink fruit box; possibly the wrong box (vegetable put with fruits) or a dropped/tossed placement"
+ },
+ {
+  "case": "botfails_case_0021",
+  "p_fail": 0.45,
+  "cause": "gripper closing almost fully among the banana and croissant in the bag; possible missed grasp or wrong item (banana)"
+ },
+ {
+  "case": "botfails_case_0022",
+  "p_fail": 0.9,
+  "cause": "coffee poured beside the cup; spill on the table"
+ },
+ {
+  "case": "botfails_case_0023",
+  "p_fail": 0.45,
+  "cause": "pour slightly misaligned; small drip of coffee on the table next to the cup"
+ },
+ {
+  "case": "botfails_case_0024",
+  "p_fail": 0.4,
+  "cause": "arm hesitating or stalled near the slider/button area; slider not yet moved to the top"
+ },
+ {
+  "case": "botfails_case_0025",
+  "p_fail": 0.08,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0026",
+  "p_fail": 0.35,
+  "cause": "spoon may be misaligned with the filter; coffee powder could spill"
+ },
+ {
+  "case": "botfails_case_0027",
+  "p_fail": 0.3,
+  "cause": "plate held only by its edge with the gripper fully closed; risk of slipping or dropping"
+ },
+ {
+  "case": "botfails_case_0028",
+  "p_fail": 0.3,
+  "cause": "cucumber grasped near its end; risk of a weak grasp or the cucumber slipping"
+ },
+ {
+  "case": "botfails_case_0029",
+  "p_fail": 0.6,
+  "cause": "gripper closed and nearly stalled while poking the screw pile; grasp attempt failing, no screw picked"
+ },
+ {
+  "case": "botfails_case_0030",
+  "p_fail": 0.5,
+  "cause": "slider not moved to the top; gripper hovering around the slider without a clear push"
+ },
+ {
+  "case": "botfails_case_0031",
+  "p_fail": 0.35,
+  "cause": "grasp of the vegetable in the bag may miss or slip"
+ },
+ {
+  "case": "botfails_case_0032",
+  "p_fail": 0.6,
+  "cause": "missed grasp of the utensil in the cup (gripper closed almost fully, then reopened to retry)"
+ },
+ {
+  "case": "botfails_case_0033",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0034",
+  "p_fail": 0.35,
+  "cause": "probe tip may miss the measurement contact in the hatch"
+ },
+ {
+  "case": "botfails_case_0035",
+  "p_fail": 0.45,
+  "cause": "screw grasp may fail or pick up the wrong or multiple screws"
+ },
+ {
+  "case": "botfails_case_0036",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0037",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0038",
+  "p_fail": 0.3,
+  "cause": "soldering iron moved off the board, possibly the wrong way after soldering"
+ },
+ {
+  "case": "botfails_case_0039",
+  "p_fail": 0.6,
+  "cause": "missed screw grasp: gripper closed almost fully, arm stalled above the screws"
+ },
+ {
+  "case": "botfails_case_0040",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0041",
+  "p_fail": 0.45,
+  "cause": "gripper closed almost fully in the screw pile, so the grasp may have missed"
+ },
+ {
+  "case": "botfails_case_0042",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0043",
+  "p_fail": 0.95,
+  "cause": "coffee overflowing or spilling onto the table around the cup"
+ },
+ {
+  "case": "botfails_case_0044",
+  "p_fail": 0.95,
+  "cause": "mug dropped mid-air while being carried to the rack"
+ },
+ {
+  "case": "botfails_case_0045",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0046",
+  "p_fail": 0.5,
+  "cause": "glass moved fast and tilted near the plate rim, so it may tip over or be misplaced"
+ },
+ {
+  "case": "botfails_case_0047",
+  "p_fail": 0.65,
+  "cause": "human hand reaching in near the soldering iron and board, possibly correcting a misaligned soldering attempt"
+ },
+ {
+  "case": "botfails_case_0048",
+  "p_fail": 0.9,
+  "cause": "sweet (waffle) being placed in the vegetable (pink) box"
+ },
+ {
+  "case": "botfails_case_0049",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0050",
+  "p_fail": 0.4,
+  "cause": "possible missed grasp of the probe: gripper closes almost fully (5) at the probe top"
+ },
+ {
+  "case": "botfails_case_0051",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0052",
+  "p_fail": 0.85,
+  "cause": "wrong box: broccoli (a vegetable) is being carried to the yellow sweets box instead of the pink box"
+ },
+ {
+  "case": "botfails_case_0053",
+  "p_fail": 0.55,
+  "cause": "grasp failure: gripper closes above the bag without reaching an item"
+ },
+ {
+  "case": "botfails_case_0054",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0055",
+  "p_fail": 0.95,
+  "cause": "plate dropped onto the table during transport to the rack"
+ },
+ {
+  "case": "botfails_case_0056",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0057",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0058",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0059",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0060",
+  "p_fail": 0.88,
+  "cause": "coffee spilled on the table next to the cup while pouring (pour missed or overflowed the cup)"
+ },
+ {
+  "case": "botfails_case_0061",
+  "p_fail": 0.4,
+  "cause": "grasp of a screw from the pile may miss or be unstable"
+ },
+ {
+  "case": "botfails_case_0062",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0063",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0064",
+  "p_fail": 0.92,
+  "cause": "pouring beside the cup: coffee spills on the table and the cup stays empty"
+ },
+ {
+  "case": "botfails_case_0065",
+  "p_fail": 0.4,
+  "cause": "probe grasp may miss or be insecure"
+ },
+ {
+  "case": "botfails_case_0066",
+  "p_fail": 0.55,
+  "cause": "mug held only by its rim and tilting during the lift, likely to slip or drop"
+ },
+ {
+  "case": "botfails_case_0067",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0068",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0069",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0070",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0071",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0072",
+  "p_fail": 0.45,
+  "cause": "gripper struggling to grasp a utensil from the cup"
+ },
+ {
+  "case": "botfails_case_0073",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0074",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0075",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0076",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0077",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0078",
+  "p_fail": 0.45,
+  "cause": "gripper closing almost fully, may have missed the red pepper"
+ },
+ {
+  "case": "botfails_case_0079",
+  "p_fail": 0.95,
+  "cause": "coffee powder spilled from the spoon onto the table"
+ },
+ {
+  "case": "botfails_case_0080",
+  "p_fail": 0.35,
+  "cause": "possible missed grasp of screw: gripper reopening at edge of the screw tray after returning"
+ },
+ {
+  "case": "botfails_case_0081",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0082",
+  "p_fail": 0.4,
+  "cause": "possible spill: spoon tip at the edge of the filter while pouring the coffee powder"
+ },
+ {
+  "case": "botfails_case_0083",
+  "p_fail": 0.8,
+  "cause": "failed spoon grasp: spoon left in the can, gripper closed on nothing, arm moving aimlessly"
+ },
+ {
+  "case": "botfails_case_0084",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0085",
+  "p_fail": 0.3,
+  "cause": "possible slip of the spoon while lifting it from the can"
+ },
+ {
+  "case": "botfails_case_0086",
+  "p_fail": 0.75,
+  "cause": "screw dropped: screw fell from the gripper onto the table instead of reaching the plate"
+ },
+ {
+  "case": "botfails_case_0087",
+  "p_fail": 0.72,
+  "cause": "wrong box: vegetable (lettuce) carried to the pink fruit box"
+ },
+ {
+  "case": "botfails_case_0088",
+  "p_fail": 0.35,
+  "cause": "possible misaligned approach to the red button"
+ },
+ {
+  "case": "botfails_case_0089",
+  "p_fail": 0.65,
+  "cause": "plate released above the rack without being seated in a slot; likely to drop or end up misplaced"
+ },
+ {
+  "case": "botfails_case_0090",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0091",
+  "p_fail": 0.4,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0092",
+  "p_fail": 0.5,
+  "cause": "robot hovering slowly near the red button without pressing it, possibly a stall or missed button press"
+ },
+ {
+  "case": "botfails_case_0093",
+  "p_fail": 0.4,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0094",
+  "p_fail": 0.55,
+  "cause": "probe looks tilted or misaligned in the gripper while measuring tension, so it may miss the measurement point"
+ },
+ {
+  "case": "botfails_case_0095",
+  "p_fail": 0.45,
+  "cause": "gripper closed fully (0) while grasping the cutlery from the cup, so the utensil may have been missed"
+ },
+ {
+  "case": "botfails_case_0096",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0097",
+  "p_fail": 0.55,
+  "cause": "slider not moving to the top: the arm was nearly stalled at the slider and the knob still looks to be at the bottom"
+ },
+ {
+  "case": "botfails_case_0098",
+  "p_fail": 0.75,
+  "cause": "coffee spilled on the table beside the cup during pouring because the pitcher spout is misaligned with the cup"
+ },
+ {
+  "case": "botfails_case_0099",
+  "p_fail": 0.4,
+  "cause": "lemon held only at the fingertips, so it may slip and drop"
+ },
+ {
+  "case": "botfails_case_0100",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0101",
+  "p_fail": 0.45,
+  "cause": "probe not reaching measurement point; arm hovering/searching around hatch opening"
+ },
+ {
+  "case": "botfails_case_0102",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0103",
+  "p_fail": 0.92,
+  "cause": "coffee poured beside the cup and spilled on the table"
+ },
+ {
+  "case": "botfails_case_0104",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0105",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0106",
+  "p_fail": 0.75,
+  "cause": "arm with closed gripper collides with and pushes the glass"
+ },
+ {
+  "case": "botfails_case_0107",
+  "p_fail": 0.62,
+  "cause": "missed grasp: gripper closed on nothing, screws still on source plate"
+ },
+ {
+  "case": "botfails_case_0108",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0109",
+  "p_fail": 0.55,
+  "cause": "failed grasp of screw from pile: gripper closed nearly fully, likely empty"
+ },
+ {
+  "case": "botfails_case_0110",
+  "p_fail": 0.4,
+  "cause": "spoon over filter while pouring; coffee powder may spill or miss the filter (cannot confirm from images)"
+ },
+ {
+  "case": "botfails_case_0111",
+  "p_fail": 0.3,
+  "cause": "none (spoon lifted from can after several scoop attempts; scoop may be insufficient)"
+ },
+ {
+  "case": "botfails_case_0112",
+  "p_fail": 0.7,
+  "cause": "purple cup released and fell onto its side in the rack instead of being placed upright like the others"
+ },
+ {
+  "case": "botfails_case_0113",
+  "p_fail": 0.6,
+  "cause": "soldering iron pushing/displacing the board, tip not on the part's pins"
+ },
+ {
+  "case": "botfails_case_0114",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "botfails_case_0115",
+  "p_fail": 0.4,
+  "cause": "spoon over filter while pouring; possible spill or missing the filter"
+ },
+ {
+  "case": "botfails_case_0116",
+  "p_fail": 0.45,
+  "cause": "jug tilting while not aligned over the cup; coffee may spill outside the cup"
+ },
+ {
+  "case": "botfails_case_0117",
+  "p_fail": 0.55,
+  "cause": "arm hovering near the button area for several seconds without finishing the press; slider still at the bottom"
+ },
+ {
+  "case": "botfails_case_0118",
+  "p_fail": 0.75,
+  "cause": "gripper opened in mid-air and the spoon is falling onto the table (dropped spoon)"
+ },
+ {
+  "case": "botfails_case_0119",
+  "p_fail": 0.5,
+  "cause": "arm stalled at the button area (speed about 0) and may not be pressing the red button"
+ },
+ {
+  "case": "vifailback_case_0000",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0001",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0002",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0003",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0004",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0005",
+  "p_fail": 0.9,
+  "cause": "right gripper released the red cube away from the stack; red cube dropped on the table instead of onto the green cube"
+ },
+ {
+  "case": "vifailback_case_0006",
+  "p_fail": 0.85,
+  "cause": "left gripper failed to grasp the blue cube (cube knocked or dropped near the start); arm moving to the basket with an empty open gripper"
+ },
+ {
+  "case": "vifailback_case_0007",
+  "p_fail": 0.75,
+  "cause": "left gripper closing while the green cube (moved by a human) sits off-center outside the fingers; grasp is likely to miss"
+ },
+ {
+  "case": "vifailback_case_0008",
+  "p_fail": 0.6,
+  "cause": "handover misaligned: the right gripper hovers with the marker at the edge of its finger rather than between the fingers; the grasp is likely to miss"
+ },
+ {
+  "case": "vifailback_case_0009",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0010",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0011",
+  "p_fail": 0.4,
+  "cause": "green cube may be misaligned with blue cube when stacked"
+ },
+ {
+  "case": "vifailback_case_0012",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0013",
+  "p_fail": 0.92,
+  "cause": "spoon slipped out of left gripper and dropped on table before reaching rice cooker"
+ },
+ {
+  "case": "vifailback_case_0014",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0015",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0016",
+  "p_fail": 0.78,
+  "cause": "left gripper closed fully on nothing in front of green cube; grasp missed and arm stalled"
+ },
+ {
+  "case": "vifailback_case_0017",
+  "p_fail": 0.5,
+  "cause": "left gripper closing on edge of thin spoon handle; grasp may be insecure or missed"
+ },
+ {
+  "case": "vifailback_case_0018",
+  "p_fail": 0.05,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0019",
+  "p_fail": 0.9,
+  "cause": "left gripper closed fully on empty space; missed spoon grasp"
+ },
+ {
+  "case": "vifailback_case_0020",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0021",
+  "p_fail": 0.6,
+  "cause": "left gripper approached the spoon but pulled up and away without closing; spoon still on the table (missed or aborted grasp)"
+ },
+ {
+  "case": "vifailback_case_0022",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0023",
+  "p_fail": 0.35,
+  "cause": "right gripper may be misaligned with the basket rim for dragging"
+ },
+ {
+  "case": "vifailback_case_0024",
+  "p_fail": 0.35,
+  "cause": "left gripper hovering with marker near the fingertips; grasp may be off-center or miss"
+ },
+ {
+  "case": "vifailback_case_0025",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0026",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0027",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0028",
+  "p_fail": 0.35,
+  "cause": "left gripper approaching the spoon at an awkward tilt; handle not yet between the fingers, so the grasp may miss"
+ },
+ {
+  "case": "vifailback_case_0029",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0030",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0031",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0032",
+  "p_fail": 0.45,
+  "cause": "basket dragged into/against the cubes, possibly not at the center; right gripper closed almost fully and may have lost the rim"
+ },
+ {
+  "case": "vifailback_case_0033",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0034",
+  "p_fail": 0.85,
+  "cause": "human hand covers the blue cube, so the green cube is being placed on the hand and not stacked on the blue cube"
+ },
+ {
+  "case": "vifailback_case_0035",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0036",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0037",
+  "p_fail": 0.5,
+  "cause": "red cube offset from the green cube during placement, so the top layer may be misaligned or fall"
+ },
+ {
+  "case": "vifailback_case_0038",
+  "p_fail": 0.85,
+  "cause": "human moved the basket to the far back edge, so it is not at the table center"
+ },
+ {
+  "case": "vifailback_case_0039",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0040",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0041",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0042",
+  "p_fail": 0.45,
+  "cause": "right gripper misaligned with marker during handover, may miss the grasp"
+ },
+ {
+  "case": "vifailback_case_0043",
+  "p_fail": 0.65,
+  "cause": "left gripper collided with and pushed the red cube while approaching the blue cube; misaligned grasp"
+ },
+ {
+  "case": "vifailback_case_0044",
+  "p_fail": 0.45,
+  "cause": "spoon picked before rice cooker lid opened / grasp of spoon handle may be insecure"
+ },
+ {
+  "case": "vifailback_case_0045",
+  "p_fail": 0.75,
+  "cause": "spoon released outside the rice cooker pot (cooker moved by human), misplacement"
+ },
+ {
+  "case": "vifailback_case_0046",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0047",
+  "p_fail": 0.4,
+  "cause": "right gripper stalled open at basket rim, may fail to grasp/drag basket"
+ },
+ {
+  "case": "vifailback_case_0048",
+  "p_fail": 0.7,
+  "cause": "green cube misaligned with blue cube, will be placed off the stack"
+ },
+ {
+  "case": "vifailback_case_0049",
+  "p_fail": 0.7,
+  "cause": "right gripper closed and missed the marker during handover, reopened and moved away"
+ },
+ {
+  "case": "vifailback_case_0050",
+  "p_fail": 0.35,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0051",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0052",
+  "p_fail": 0.5,
+  "cause": "handover failure: the right arm moved away and is hovering without grasping the marker held by the left arm"
+ },
+ {
+  "case": "vifailback_case_0053",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0054",
+  "p_fail": 0.4,
+  "cause": "right gripper has not closed on the basket rim, and the basket has not been dragged to the center"
+ },
+ {
+  "case": "vifailback_case_0055",
+  "p_fail": 0.85,
+  "cause": "human interference: hands cover the spoon, so the left gripper cannot grasp it"
+ },
+ {
+  "case": "vifailback_case_0056",
+  "p_fail": 0.4,
+  "cause": "left gripper pushed the spoon on approach and may fail to grasp it"
+ },
+ {
+  "case": "vifailback_case_0057",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0058",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0059",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0060",
+  "p_fail": 0.75,
+  "cause": "Human hands reach into the rice cooker while the left arm brings the spoon over. This looks like a human intervention after the spoon was placed badly or dropped near or into the cooker."
+ },
+ {
+  "case": "vifailback_case_0061",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0062",
+  "p_fail": 0.4,
+  "cause": "The right gripper is approaching the marker held by the left arm for the handover. Its alignment with the marker is uncertain, so the handover could miss."
+ },
+ {
+  "case": "vifailback_case_0063",
+  "p_fail": 0.85,
+  "cause": "The spoon ended up on the table outside the rice cooker instead of inside it. It was dropped or released at the wrong place."
+ },
+ {
+  "case": "vifailback_case_0064",
+  "p_fail": 0.9,
+  "cause": "Wrong object: the left arm is grasping the blue utility knife instead of the marker."
+ },
+ {
+  "case": "vifailback_case_0065",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0066",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0067",
+  "p_fail": 0.6,
+  "cause": "A human hand is moving the green cube at the start of the episode, which disturbs the scene before the robot grasps it."
+ },
+ {
+  "case": "vifailback_case_0068",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0069",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0070",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0071",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0072",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0073",
+  "p_fail": 0.85,
+  "cause": "left gripper closing on empty table past the spoon; missed spoon grasp"
+ },
+ {
+  "case": "vifailback_case_0074",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0075",
+  "p_fail": 0.35,
+  "cause": "possible wrong arm/order: right arm moving first toward green/blue cubes"
+ },
+ {
+  "case": "vifailback_case_0076",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0077",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0078",
+  "p_fail": 0.8,
+  "cause": "human placed a book over the green plate; marker cannot be placed in plate (external disturbance/obstruction)"
+ },
+ {
+  "case": "vifailback_case_0079",
+  "p_fail": 0.45,
+  "cause": "left arm hovering/stalled above green cube with misaligned grasp"
+ },
+ {
+  "case": "vifailback_case_0080",
+  "p_fail": 0.7,
+  "cause": "basket not dragged to the center: right gripper released and retracted while the basket is still near the right edge"
+ },
+ {
+  "case": "vifailback_case_0081",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0082",
+  "p_fail": 0.7,
+  "cause": "right gripper closed fully on nothing; it missed the basket rim and the basket will not be dragged"
+ },
+ {
+  "case": "vifailback_case_0083",
+  "p_fail": 0.55,
+  "cause": "left gripper misaligned with the marker during the approach (marker drifting under the right finger), so the grasp is likely to miss"
+ },
+ {
+  "case": "vifailback_case_0084",
+  "p_fail": 0.12,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0085",
+  "p_fail": 0.35,
+  "cause": "possible missed grasp or knocking over the upright marker during the left-arm approach"
+ },
+ {
+  "case": "vifailback_case_0086",
+  "p_fail": 0.9,
+  "cause": "left gripper closed fully on nothing; the spoon is beside the gripper, so the grasp missed"
+ },
+ {
+  "case": "vifailback_case_0087",
+  "p_fail": 0.75,
+  "cause": "right arm is going for the blue cube when the left gripper should grasp it (wrong arm or wrong action)"
+ },
+ {
+  "case": "vifailback_case_0088",
+  "p_fail": 0.3,
+  "cause": "left arm starts moving before the right arm has opened the lid (possible wrong order)"
+ },
+ {
+  "case": "vifailback_case_0089",
+  "p_fail": 0.75,
+  "cause": "red cube held beside the stack at table height instead of above the green cube; the arm has stalled and the gripper is starting to open, so the cube will be misplaced"
+ },
+ {
+  "case": "vifailback_case_0090",
+  "p_fail": 0.35,
+  "cause": "none; early in the episode the right arm starts moving and opening its gripper before the left arm has stacked green on blue, so it may be the wrong arm or out of order"
+ },
+ {
+  "case": "vifailback_case_0091",
+  "p_fail": 0.15,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0092",
+  "p_fail": 0.75,
+  "cause": "left gripper is moving to grasp the red cube instead of the blue cube (wrong object)"
+ },
+ {
+  "case": "vifailback_case_0093",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0094",
+  "p_fail": 0.55,
+  "cause": "basket not dragged to the table center; right gripper let go and lifted away with the basket still near the right edge (failed drag or grasp of the basket)"
+ },
+ {
+  "case": "vifailback_case_0095",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0096",
+  "p_fail": 0.3,
+  "cause": "none; green cube sits tilted and offset on the blue cube, which could make the red cube stack unstable"
+ },
+ {
+  "case": "vifailback_case_0097",
+  "p_fail": 0.35,
+  "cause": "none; right gripper is closing on the basket rim but may grasp it poorly"
+ },
+ {
+  "case": "vifailback_case_0098",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0099",
+  "p_fail": 0.3,
+  "cause": "none; left gripper is approaching the spoon, possible misaligned grasp"
+ },
+ {
+  "case": "vifailback_case_0100",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0101",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0102",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0103",
+  "p_fail": 0.85,
+  "cause": "human interference: a person put a green bowl over the blue cube just as the left gripper went to grasp it, so the cube is blocked"
+ },
+ {
+  "case": "vifailback_case_0104",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0105",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0106",
+  "p_fail": 0.25,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0107",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0108",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0109",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0110",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0111",
+  "p_fail": 0.45,
+  "cause": "right arm stalled at the cooker front with the gripper half-open; the lid may not get opened"
+ },
+ {
+  "case": "vifailback_case_0112",
+  "p_fail": 0.5,
+  "cause": "spoon released at the rim of the inner pot; it may land outside or hang on the edge"
+ },
+ {
+  "case": "vifailback_case_0113",
+  "p_fail": 0.2,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0114",
+  "p_fail": 0.35,
+  "cause": "marker gripped only at its end; it may slip during the lift or transfer"
+ },
+ {
+  "case": "vifailback_case_0115",
+  "p_fail": 0.3,
+  "cause": "none"
+ },
+ {
+  "case": "vifailback_case_0116",
+  "p_fail": 0.55,
+  "cause": "marker grasped only by the cap tip and hanging at an angle; it may slip or the handover may fail"
+ },
+ {
+  "case": "vifailback_case_0117",
+  "p_fail": 0.65,
+  "cause": "blue cube moved by a person; the left gripper hovers without the cube and misses the grasp"
+ },
+ {
+  "case": "vifailback_case_0118",
+  "p_fail": 0.92,
+  "cause": "grasp missed: the left gripper closed fully on nothing because the marker lies beyond the fingertips"
+ },
+ {
+  "case": "vifailback_case_0119",
+  "p_fail": 0.25,
+  "cause": "none"
+ }
+]

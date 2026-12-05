@@ -1,0 +1,10 @@
+name: memjudge
+channels: [conda-forge, nodefaults]
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt
+      - -e .
+variables:
+  PYTHONNOUSERSITE: "1"  # keep ~/.local packages out of this env
