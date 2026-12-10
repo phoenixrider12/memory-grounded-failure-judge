@@ -234,4 +234,5 @@ episodes, which this repository does not include, so no script here produces the
 
 ## License
 
-To be decided by the authors (see `LICENSE`). The datasets keep their own licenses (above).
+The code and result tables are released under the MIT License (`LICENSE`): use, modify and share them
+freely. The datasets, and the feature bank and judge answers derived from them, keep their own licenses (above).

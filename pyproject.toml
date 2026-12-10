@@ -3,6 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
+license = {text = "MIT"}
 name = "memjudge"
 version = "1.0.0"
 description = "Memory-grounded robot failure detection: Contrastive Memory Retrieval (CMR) and a memory-grounded VLM judge"
