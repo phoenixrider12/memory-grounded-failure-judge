@@ -18,7 +18,8 @@ tasks. The tables and Figs. 2-3 of the report can be reproduced from a precomput
 answers, on CPU and without calling a VLM (Tables 2 and 3 over three datasets, since the RoboVAD answers are not
 shipped, see "Notes on reproducibility"). Fig. 1 also needs the raw BotFails videos.
 
-<!-- Authors and contact: to be filled in. -->
+**Authors and contact:** Megha Bindiganavale (megha.bindiganavale@stanford.edu) and Aryaman Gupta
+(aryamann@stanford.edu), Stanford University.
 
 ## Contents
 
