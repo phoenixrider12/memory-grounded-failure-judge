@@ -1,4 +1,4 @@
-"""Editing the memory (report Sec. 4.5, Fig. 3): what CMR detects as experience is added to or removed from a task's
+"""Editing the memory (report Sec. 4.3, Fig. 3): what CMR detects as experience is added to or removed from a task's
 memory. Every experiment builds new memories for the folds of a task set, runs CMR (k = 10) on them and saves the
 per-window outputs under <runs>/memory/<experiment>/<task set>/<condition...>/cmr; tables are computed from those
 files (scripts/04_memory_experiments.py summarize). Removed experience is never relabeled: its windows become ignored

@@ -1,5 +1,5 @@
 """Judge benchmark cases: moments sampled from the evaluated episodes, each rendered as a case folder that a read-only
-VLM judge reads (report Sec. 3.3 and 4.2).
+VLM judge reads (report Sec. 3.4 and 4.2).
 
 Sampling (independent of every method's scores): per dataset, moments from the evaluated (out-of-fold) episodes of
 the dataset's protocol, in four strata:

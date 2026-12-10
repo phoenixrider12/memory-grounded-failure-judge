@@ -1,7 +1,7 @@
 """Step 2 (CPU): run every score on every task set under its cross-validation protocol and save the per-window
 outputs to $OUTPUT_ROOT/runs/main/<task set>/<method>.{windows,episodes}.parquet.
 
-  python scripts/02_run_scores.py                                    # everything (hours on a 48-core machine)
+  python scripts/02_run_scores.py                                    # everything (under an hour on a 48-core machine)
   python scripts/02_run_scores.py --task-sets botfails --methods cmr classifier --tasks domotic_dishTidyUp
                                                                      # one task, two methods (about a minute)
 

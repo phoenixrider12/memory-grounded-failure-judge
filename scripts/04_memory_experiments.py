@@ -1,4 +1,4 @@
-"""Step 4 (CPU): editing the memory (report Sec. 4.5 and Fig. 3), with CMR.
+"""Step 4 (CPU): editing the memory (report Sec. 4.3 and Fig. 3), with CMR.
 
   run        build the edited memories and save CMR's per-window outputs under $OUTPUT_ROOT/runs/memory/ (resumes:
              saved runs are skipped). All experiments on all task sets take many hours on 48 cores; storeback is

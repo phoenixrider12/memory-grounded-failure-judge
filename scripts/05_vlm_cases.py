@@ -1,4 +1,4 @@
-"""Step 5: build the judge benchmark's case folders (report Sec. 4.1, "Judge benchmark"). Needs the feature bank (for
+"""Step 5: build the judge benchmark's case folders (report Sec. 4.2). Needs the feature bank (for
 retrieval) and the raw videos of each dataset (for the images); CPU only, about 30 min per dataset (BotFails).
 
   python scripts/05_vlm_cases.py --out bench/                     # the paper's 480 moments: 120 per dataset, seed 1

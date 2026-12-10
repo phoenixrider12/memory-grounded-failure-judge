@@ -4,18 +4,19 @@ Code for the CS224V report of the same title. A robot keeps an **experience memo
 video and proprioception) of its past episodes, each failing or nominal. For every moment to judge it retrieves the
 most similar stored failures and the most similar nominal moments. The memory is used in two ways:
 
-- **Memory-grounded VLM judge** (report Sec. 3.3, 4.2-4.3). Claude, run as read-only Claude Code subagents, judges a
+- **Memory-grounded VLM judge** (report Sec. 3.4, 4.2). Claude, run as read-only Claude Code subagents, judges a
   case folder holding the current moment and its labeled neighbors from memory, and returns the probability that the
   robot is failing and a likely cause.
-- **Contrastive Memory Retrieval (CMR)** (Sec. 3.4, 4.4-4.5). It scores a moment as its mean similarity to the 10
+- **Contrastive Memory Retrieval (CMR)** (Sec. 3.3, 3.5, 4.3). It scores a moment as its mean similarity to the 10
   nearest stored failure windows minus its mean similarity to the 10 nearest nominal windows. CMR is a training-free
   monitor that runs on every window, and its retrieval selects the judge's context. It is compared with other ways
   of reading the same memory: successes only (nearest nominal, Mahalanobis, RND as in FIPER), failures only, a
   logistic classifier, and CMR + classifier.
 
 Results cover four real-robot datasets (ViFailback, AgiBot World, BotFails, RoboVAD), with 6,663 episodes over 46
-tasks. Every table and figure of the report can be reproduced from a precomputed feature bank and the stored judge
-answers, on CPU and without calling a VLM.
+tasks. The tables and Figs. 2-3 of the report can be reproduced from a precomputed feature bank and the stored judge
+answers, on CPU and without calling a VLM (Tables 2 and 3 over three datasets, since the RoboVAD answers are not
+shipped, see "Notes on reproducibility"). Fig. 1 also needs the raw BotFails videos.
 
 <!-- Authors and contact: to be filled in. -->
 
@@ -116,18 +117,17 @@ runs them in order and then draws the figures. Runtimes are for one 48-core mach
 |---|---|---|---|---|
 | 0 | `bash scripts/00_download.sh features` (and `vifailback`, `botfails`, `robovad`, `agibot all` for raw data) | network | `features/`, `datasets/` | download |
 | 1 | `python scripts/01_extract_features.py extract --dataset <d>` then `... export --dataset <d>` | raw data, GPU | `$FEATURE_CACHE`, then the bank in `features/<d>` | hours per dataset on one GPU (optional: the bank is published) |
-| 2 | `python scripts/02_run_scores.py` | bank | `outputs/runs/main/<task set>/<method>.{windows,episodes}.parquet` | a few hours |
-| 3 | `python scripts/03_evaluate.py` | step 2 | `outputs/tables/detection_rows.csv`, `detection.csv` | under an hour |
+| 2 | `python scripts/02_run_scores.py` | bank | `outputs/runs/main/<task set>/<method>.{windows,episodes}.parquet` | under an hour (about 6 CPU-hours in all) |
+| 3 | `python scripts/03_evaluate.py` | step 2 | `outputs/tables/detection_rows.csv`, `detection.csv` | minutes |
 | 4 | `python scripts/04_memory_experiments.py run`, then `... summarize` | bank | `outputs/runs/memory/...`, `outputs/tables/memory_*.csv` | the longest step: many hours (the original run was spread over four 48-core machines) |
 | 5 | `python scripts/05_vlm_cases.py --out bench` | bank, raw videos | `bench/cases/`, `bench/key.csv` | about 30 min per dataset (only to judge anew) |
 | 6 | Claude Code workflow `scripts/06_vlm_judge.workflow.js`, then `python scripts/06_vlm_collect.py` | Claude Code | `bench/answers_<condition>.json` | about 1,440 judge calls (only to judge anew) |
 | 7 | `python scripts/07_vlm_score.py` (stored answers) or `--bench bench` (yours) | step 2, `results/vlm` | `outputs/tables/moments_*.csv` | ~30 s |
 | 8 | `python scripts/figures/fig{1_overview,2_simplane,3_memory}.py` | steps 2-4 (Fig. 1 also the raw BotFails videos) | `figures/*.pdf`, `*.png` | minutes |
 
-**Step 2** runs each method of `memjudge/methods.py` on each task set under its protocol (report Sec. 4.1 and
-Appendix C). These are recording-block folds for ViFailback and AgiBot World, type folds with the nominal
-demonstrations always in memory for BotFails, and the official training episodes plus recording-block folds for
-RoboVAD. Each evaluated episode is scored with a memory of the same task built from the other folds. There are six
+**Step 2** runs each method of `memjudge/methods.py` on each task set under its protocol (report Sec. 4.1). These
+are recording-block folds for ViFailback and AgiBot World, type folds with the nominal demonstrations always in
+memory for BotFails, and the official training episodes plus recording-block folds for RoboVAD. Each evaluated episode is scored with a memory of the same task built from the other folds. There are six
 task sets: `vifailback` (4 development tasks), `vifailback_heldout` (17), `agibot` (5 policy tasks),
 `agibot_industry` (5), `botfails` (10) and `robovad` (5). Analysis pools the development and held-out sets of each
 dataset. `--task-sets`, `--methods` and `--tasks` restrict a run, for example to one task.
@@ -151,8 +151,8 @@ judges and the memory scores on the same moments.
 ### Running the judge with Claude Code
 
 The judge is the subagent `.claude/agents/failure-judge.md`. Its only tool is `Read`, and its system prompt
-(report Appendix A) restricts it to the files named in its message. The instructions sent with every batch are in
-`memjudge/vlm/prompt.md`, and step 5 copies them to `bench/cases/INSTRUCTIONS.md`. To judge:
+(report Appendix B, Prompt 2) restricts it to the files named in its message. The instructions sent with every
+batch are in `memjudge/vlm/prompt.md`, and step 5 copies them to `bench/cases/INSTRUCTIONS.md`. To judge:
 
 1. Open Claude Code in this repository and type `/judge bench` (`.claude/commands/judge.md`). Or run the workflow
    directly with the Workflow tool:
@@ -180,13 +180,14 @@ All tables below are written to `$OUTPUT_ROOT/tables`. The same file under `resu
 | Table 3 (failure categories) | step 7 | `moments_failure_types.csv`, `moments == "failing now"`. Δ is `judge - CMR AUROC`, and * marks a CI that excludes 0 |
 | Table 4 (monitoring) | steps 2-3 | `detection.csv`: `curve/detected@1.0` per dataset and `mean`, and the `mean` row's `curve/window_auroc`. RND is the row `rnd_mean` |
 | Fig. 2 (similarity plane) | steps 2-3, then `fig2_simplane.py` | `figures/simplane.pdf` |
-| Sec. 4.4 text (2 FA/min, score variants, proprioception, calibrated thresholds) | steps 2-3 | `detection.csv`: `curve/detected@2.0`; rows `vote_k20`, `cmr_max`, `cmr_k5`, `cmr_k20`, `successes_only_max`, `failures_only_max`, `cmr_video_only`, `cmr_pose_proprio`; `cal@1/detected` and `cal@1/false_alarms_per_min` |
-| Fig. 3 and Sec. 4.5 (editing the memory) | step 4, then `fig3_memory.py` | `memory_storeback.csv` (a), `memory_storeback_types.csv` (per type), `memory_budget.csv` and `memory_fail_budget.csv` (b), `memory_fail_select.csv` and `memory_fail_select_coverage.csv` (c), `memory_episodes.csv` and `memory_episodes_share_log.csv` (d), `memory_seen_unseen.csv` (seen versus unseen types) |
+| Sec. 4.3 text (2 FA/min, score variants, proprioception, calibrated thresholds) | steps 2-3 | `detection.csv`: `curve/detected@2.0`; rows `vote_k20`, `cmr_max`, `cmr_k5`, `cmr_k20`, `successes_only_max`, `failures_only_max`, `cmr_video_only`, `cmr_pose_proprio`; `cal@1/detected` and `cal@1/false_alarms_per_min` |
+| Fig. 3 and Sec. 4.3, H3-H4 (editing the memory) | step 4, then `fig3_memory.py` | `memory_storeback.csv` (a), `memory_storeback_types.csv` (per type), `memory_budget.csv` and `memory_fail_budget.csv` (b), `memory_fail_select.csv` and `memory_fail_select_coverage.csv` (c), `memory_episodes.csv` and `memory_episodes_share_log.csv` (d), `memory_seen_unseen.csv` (seen versus unseen types) |
 | Fig. 1 (overview) | steps 2-3, then `fig1_overview.py` | `figures/overview_spill.pdf` |
-| Appendix A (judge instructions) | | `memjudge/vlm/prompt.md`, `.claude/agents/failure-judge.md` |
+| Appendices A and B (judge instructions, system prompt, batch message) | | `memjudge/vlm/prompt.md`, `.claude/agents/failure-judge.md`, `scripts/06_vlm_judge.workflow.js` |
+| Table 5 (example judgements, Appendix C) | | stored answers in `results/vlm/answers_{zeroshot,ragstats}.json` (cases `botfails_case_0016`, `botfails_case_0005`, `agibot_case_0046`, `vifailback_case_0082`) |
 
-The example case of Appendix B (`case_example.png`) was assembled by hand from the images of one benchmark case, so
-no script produces it.
+The example rollouts of Figs. 4-6 (Appendix C) come from a separate run of the judge on consecutive moments of three
+episodes, which this repository does not include, so no script here produces them.
 
 ## Names in the code
 
@@ -206,16 +207,18 @@ no script produces it.
 - **Causal velocity.** BotFails and RoboVAD record no joint velocities. They are derived from the joint positions
   with a backward difference, v[t] = (s[t] - s[t-1]) * fps, which uses no frame after t. The published feature bank
   stored a central difference, so the bank loader recomputes the velocity on load. All reported scores use the
-  backward difference. The stored judge cases were built before this fix (report Appendix C), so case folders
-  rebuilt by step 5 differ slightly from the judged ones for these two datasets. Rebuilding the BotFails cases gives
-  the same 120 moments, case ids and instructions. The robot-state arm speed differs, and in 4 of the 120 cases the
-  retrieved references or the retrieval statistics differ slightly, because velocity enters the retrieval embedding.
-- **RND** trains small networks on the GPU when one is available, and GPU and CPU results differ slightly. Every
-  other score is deterministic. Different CPUs can still change scores by about 1e-8 through BLAS.
+  backward difference. The stored judge cases were built before this fix, so case folders rebuilt by step 5 differ
+  slightly from the judged ones for these two datasets. Rebuilding the BotFails cases gives the same 120 moments,
+  case ids and instructions. The robot-state arm speed differs, and in 4 of the 120 cases the retrieved references
+  or the retrieval statistics differ slightly, because velocity enters the retrieval embedding.
+- **RND** trains small networks on the GPU when one is available, and results differ slightly between GPUs and
+  between GPU and CPU (a rerun on other GPUs moved RND's per-dataset detection by up to about 2 points and left the
+  report's rounded RND numbers unchanged). Every other score is deterministic. Different CPUs can still change
+  scores by about 1e-8 through BLAS.
 - **Detected at 10% FPR** (Table 2) breaks ties between equal scores at random, which matters for the judge's
   discrete probabilities. Step 7 computes the expected value of the random tie-break in closed form. The report's
-  numbers came from averaging 100 random tie-breaks, so `moments_detection.csv` can differ from `results/` in the
-  third decimal (see `results/README.md`). Table 3 still averages 100 random tie-breaks, because the same random
+  numbers came from averaging 100 random tie-breaks, so `moments_detection.csv` can differ from `results/` by up to
+  about 0.01 (see `results/README.md`). Table 3 still averages 100 random tie-breaks, because the same random
   generator also drives its bootstrap intervals.
 - **Without the RoboVAD judge answers** (left out of `results/vlm` because of its license), step 7 averages Table 2
   over three datasets. Table 3 then also differs, because its categories and random draws depend on all moments.

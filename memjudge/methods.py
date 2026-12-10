@@ -25,7 +25,7 @@ METHODS = {
     "failures_only": ("Failures only, nearest failures (k = 10)", RetrievalConfig("failures", k=10)),
     "classifier": ("Binary classifier", CLASSIFIER),
     "cmr_classifier": ("CMR + classifier", EnsembleConfig((CMR, CLASSIFIER))),
-    # score variants discussed in Sec. 4.4 ("the contrast matters more than the exact score")
+    # score variants discussed in Sec. 4.3 ("the contrast matters more than the exact score")
     "cmr_k5": ("CMR, k = 5", RetrievalConfig("cmr", k=5)),
     "cmr_k20": ("CMR, k = 20", RetrievalConfig("cmr", k=20)),
     "cmr_max": ("Max - max (k = 1)", RetrievalConfig("cmr", k=1)),

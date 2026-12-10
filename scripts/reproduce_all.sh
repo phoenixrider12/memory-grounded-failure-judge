@@ -9,8 +9,8 @@ J=${1:-24}
 run() { echo "[reproduce] $*"; python "$@"; }
 
 run scripts/02_run_scores.py --jobs "$J"                 # per-window outputs of every score -> outputs/runs/main
-run scripts/03_evaluate.py --jobs "$J"                   # Table 4, Sec. 4.4 -> outputs/tables/detection*.csv
-run scripts/04_memory_experiments.py run --jobs "$J"     # Sec. 4.5 -> outputs/runs/memory
+run scripts/03_evaluate.py --jobs "$J"                   # Table 4, Sec. 4.3 -> outputs/tables/detection*.csv
+run scripts/04_memory_experiments.py run --jobs "$J"     # Sec. 4.3 -> outputs/runs/memory
 run scripts/04_memory_experiments.py summarize --jobs "$J"
 run scripts/07_vlm_score.py                              # Tables 2 and 3 from results/vlm
 run scripts/figures/fig2_simplane.py --jobs "$J"         # Fig. 2 -> figures/simplane.pdf

@@ -1,6 +1,6 @@
-"""Step 3 (CPU): failure-detection metrics of every saved run of step 2 (report Table 4 and Sec. 4.4).
+"""Step 3 (CPU): failure-detection metrics of every saved run of step 2 (report Table 4 and Sec. 4.3).
 
-  python scripts/03_evaluate.py              # all runs under $OUTPUT_ROOT/runs/main (under an hour on 24 cores)
+  python scripts/03_evaluate.py              # all runs under $OUTPUT_ROOT/runs/main (minutes on 24 cores)
 
 Writes to $OUTPUT_ROOT/tables:
   detection_rows.csv   one row per (task set, method, task): every metric of memjudge.eval.task_metrics

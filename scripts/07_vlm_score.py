@@ -1,4 +1,4 @@
-"""Step 7 (CPU, about 5 min): score the judge benchmark from the answer key, the judgements and the saved runs of
+"""Step 7 (CPU, under a minute): score the judge benchmark from the answer key, the judgements and the saved runs of
 step 2 (report Tables 2 and 3). No VLM is called: by default the stored judgements in results/vlm are re-scored.
 
   python scripts/07_vlm_score.py                         # results/vlm + $OUTPUT_ROOT/runs/main
