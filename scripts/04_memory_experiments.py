@@ -25,14 +25,15 @@ from concurrent.futures import ProcessPoolExecutor  # noqa: E402
 import pandas as pd  # noqa: E402
 
 from memjudge import paths, summary  # noqa: E402
-from memjudge.data import DATASETS, TASK_SETS, Fold, folds_for, load_episodes  # noqa: E402
+from memjudge.data import DATASETS, TASK_SETS, Fold, available_task_sets, folds_for, load_episodes  # noqa: E402
 from memjudge.experiments import memory_editing as me  # noqa: E402
 
 
 def run(a):
     me.SAVE = paths.runs_root() / "memory"
-    task_sets = ["robovad", "botfails"] if a.exp == ["seen_unseen"] else a.task_sets
-    for ts in set(task_sets) | ({"robovad", "botfails"} if "seen_unseen" in a.exp else set()):
+    extra = available_task_sets(["robovad", "botfails"]) if "seen_unseen" in a.exp else []
+    task_sets = extra if a.exp == ["seen_unseen"] else available_task_sets(a.task_sets)
+    for ts in set(task_sets) | set(extra):
         me.EPISODES[ts] = load_episodes(ts)
         folds = folds_for(ts, me.EPISODES[ts])
         if a.tasks:

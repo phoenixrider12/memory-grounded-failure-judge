@@ -24,6 +24,22 @@ TASK_SETS = {  # task set -> (dataset, tasks; None = every task)
 }
 DATASETS = ("vifailback", "agibot", "botfails", "robovad")
 DATASET_OF = {ts: ds for ts, (ds, _) in TASK_SETS.items()}
+
+
+def available_task_sets(task_sets=None) -> list[str]:
+    """The given task sets (default: all) whose dataset has a feature bank under FEATURE_ROOT. The shared bank leaves
+    out RoboVAD, whose license (CC BY-NC-ND 4.0) forbids redistributing derived data: until its features are computed
+    with step 1, its task sets are skipped with a note."""
+    keep, missing = [], set()
+    for ts in (task_sets or TASK_SETS):
+        if (paths.feature_root() / DATASET_OF[ts]).is_dir():
+            keep.append(ts)
+        else:
+            missing.add(DATASET_OF[ts])
+    for ds in sorted(missing):
+        print(f"skipping {ds}: no features in {paths.feature_root() / ds} (README, \"Data\": RoboVAD features are "
+              f"not shared and must be computed with step 1)", flush=True)
+    return keep
 RAW_DIRS = {"vifailback": "vifailback", "agibot": "agibot", "botfails": "botfails/BotFails",
             "robovad": "robovad/RoboVAD"}
 SOURCES = {

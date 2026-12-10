@@ -487,7 +487,7 @@ JOBS = {  # experiment -> (items(task sets), job)
     "fail_select": (fail_select_items, fail_select_job),
     "episodes": (episodes_items, episodes_job),
     "episodes_share": (lambda task_sets: [(ts, q) for ts in task_sets for q in LEVELS], episodes_share_job),
-    "seen_unseen": (lambda task_sets: seen_unseen_items(), seen_unseen_job),
+    "seen_unseen": (lambda task_sets: [it for it in seen_unseen_items() if it[0] in EPISODES], seen_unseen_job),
 }
 # names of the condition folders below <experiment>/<task set>/ (summaries parse saved stems with these)
 CONDITIONS = {"storeback": ["task", "cause", "added", "seed"], "budget": ["select", "fraction"],

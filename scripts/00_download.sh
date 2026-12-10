@@ -2,8 +2,9 @@
 # Step 0: download the data into $DATA_ROOT (default: datasets/). Safe to re-run: resumes / skips finished files.
 #
 # Every table can be reproduced from the feature bank alone (no videos, no GPU):
-#   bash scripts/00_download.sh features      # feature bank of all four datasets -> $FEATURE_ROOT (default: features/)
-#                                             # private Hugging Face dataset: access on request (README, "Data")
+#   bash scripts/00_download.sh features      # feature bank of ViFailback, AgiBot World and BotFails -> $FEATURE_ROOT
+#                                             # (default: features/). RoboVAD (CC BY-NC-ND) may not be redistributed:
+#                                             # recompute its features with step 1 (README, "Data")
 # The raw datasets are needed only to extract features again, to build VLM judge cases and for Fig. 1:
 #   bash scripts/00_download.sh vifailback    # ~28 GB
 #   bash scripts/00_download.sh botfails      # ~9 GB, Apache-2.0
@@ -60,7 +61,7 @@ robovad() {  # Zenodo throttles single connections (~200 KB/s): fetch 48 byte ra
 }
 
 case "${1:-}" in
-  features)   hf download cs224v-datasets/exprag-features --repo-type dataset --local-dir "$F" --max-workers 8 ;;
+  features)   hf download cs224v-datasets/memjudge-features --repo-type dataset --local-dir "$F" --max-workers 8 ;;
   vifailback) hf download sii-rhos-ai/vifailback-dataset-lerobot --repo-type dataset --local-dir "$D/vifailback" --max-workers 16 ;;
   botfails)   hf download kantine/BotFails --repo-type dataset --local-dir "$D/botfails" --max-workers 8 ;;
   robovad)    robovad ;;

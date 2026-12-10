@@ -22,7 +22,7 @@ from pathlib import Path  # noqa: E402
 
 from memjudge import eval as ev  # noqa: E402
 from memjudge import methods, paths  # noqa: E402
-from memjudge.data import TASK_SETS, Fold, folds_for, load_episodes  # noqa: E402
+from memjudge.data import TASK_SETS, Fold, available_task_sets, folds_for, load_episodes  # noqa: E402
 
 FOLDS: dict = {}
 
@@ -45,6 +45,7 @@ def main():
     p.add_argument("--overwrite", action="store_true")
     a = p.parse_args()
     out = a.out or paths.runs_root() / "main"
+    a.task_sets = available_task_sets(a.task_sets)
     for ts in a.task_sets:
         folds = folds_for(ts, load_episodes(ts))
         if a.tasks:

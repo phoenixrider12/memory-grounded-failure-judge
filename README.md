@@ -73,10 +73,17 @@ command from there.
 | `OUTPUT_ROOT` | `outputs/` | per-window outputs (`runs/`) and result tables (`tables/`) |
 | `FEATURE_CACHE` | `.cache/features/` | per-video features written by step 1 before the bank is exported |
 
-**Feature bank.** Per-window V-JEPA 2 features, labels, annotations and per-frame proprioception of all four
-datasets, about 2.6 GB. It is a private Hugging Face dataset (`cs224v-datasets/exprag-features`), and access is
-granted on request to the authors. With access, `bash scripts/00_download.sh features` downloads it. Without
-access, build it from the raw data with step 1.
+**Feature bank.** Per-window V-JEPA 2 features, labels, annotations and per-frame proprioception of ViFailback,
+AgiBot World and BotFails, about 2.3 GB, in the Hugging Face dataset
+[`cs224v-datasets/memjudge-features`](https://huggingface.co/datasets/cs224v-datasets/memjudge-features).
+`bash scripts/00_download.sh features` downloads it into `features/`.
+
+**RoboVAD features are not shared.** RoboVAD's license (CC BY-NC-ND 4.0) does not allow its data or anything derived
+from it, such as these features, to be redistributed, so the bank leaves it out. Its results can be reproduced by
+recomputing its features from the raw data: download RoboVAD (`bash scripts/00_download.sh robovad`), then run step 1
+for it (`python scripts/01_extract_features.py extract --dataset robovad`, then `... export --dataset robovad`, a
+few hours on one GPU), which writes `features/robovad/` in the same format. Without it, steps 2-4 run on the other three
+datasets, and the four-dataset means of the report are not formed.
 
 **Raw datasets** (`bash scripts/00_download.sh <name>`). Each dataset keeps its own license. Respect it.
 
@@ -116,7 +123,7 @@ runs them in order and then draws the figures. Runtimes are for one 48-core mach
 | Step | Command | Needs | Writes | Time |
 |---|---|---|---|---|
 | 0 | `bash scripts/00_download.sh features` (and `vifailback`, `botfails`, `robovad`, `agibot all` for raw data) | network | `features/`, `datasets/` | download |
-| 1 | `python scripts/01_extract_features.py extract --dataset <d>` then `... export --dataset <d>` | raw data, GPU | `$FEATURE_CACHE`, then the bank in `features/<d>` | hours per dataset on one GPU (optional: the bank is published) |
+| 1 | `python scripts/01_extract_features.py extract --dataset <d>` then `... export --dataset <d>` | raw data, GPU | `$FEATURE_CACHE`, then the bank in `features/<d>` | hours per dataset on one GPU (needed only for RoboVAD: the other three are in the bank) |
 | 2 | `python scripts/02_run_scores.py` | bank | `outputs/runs/main/<task set>/<method>.{windows,episodes}.parquet` | under an hour (about 6 CPU-hours in all) |
 | 3 | `python scripts/03_evaluate.py` | step 2 | `outputs/tables/detection_rows.csv`, `detection.csv` | minutes |
 | 4 | `python scripts/04_memory_experiments.py run`, then `... summarize` | bank | `outputs/runs/memory/...`, `outputs/tables/memory_*.csv` | the longest step: many hours (the original run was spread over four 48-core machines) |
